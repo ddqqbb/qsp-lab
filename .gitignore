@@ -1,0 +1,46 @@
+# Local credentials/data; ignore rules do not replace review.
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+**/secrets/
+**/credentials/
+**/.private/
+**/.lab-local/
+**/pgdata/
+**/postgres-data/
+*.dump
+*.backup
+*.hprof
+*.jfr
+
+# Generated build and test output
+**/target/
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.vite/
+**/.pytest_cache/
+**/__pycache__/
+**/.venv/
+**/playwright-report/
+**/test-results/
+/tmp/
+/logs/
+
+# Local tooling
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Do not blanket-ignore fixtures, evidence, *.sql or *.json.
+# Only stage reviewed, reproducible, public-safe content.
