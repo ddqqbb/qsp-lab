@@ -1,29 +1,30 @@
-# QSP Lab｜工程验证实验室
+# QSP Lab｜独立技术实验室
 
-独立开展 QSP 预开发、工程验证及反例研究。目标是通过实际、可复现的工程证据提前发现设计问题，降低正式开发风险，比较更轻量可靠的实现。代码可以全部废弃；有证据的失败也是有效成果。
+为 QSP 正式开发提前探路：找出真正的问题，尝试更好、更轻量的实现，以真实实验支持取舍。实验代码可全部废弃；没有值得反馈的问题也是正常结果。**不建立第二套开发手册、全量验收覆盖账本或永久实验任务库。**
 
-## Codex Cloud 首次设置：请先执行本节
+正式项目 [ddqqbb/qsp](https://github.com/ddqqbb/qsp) 的 docs/replan 是只读设计来源。按任务固定 SHA 读取所需正式原文，不 fork、不复制手册、代码或历史，不写正式仓库。
 
-**只选择本仓库 ddqqbb/qsp-lab，使用 main。** 首先阅读 [AGENTS](AGENTS.md)、[ENVIRONMENT](docs/ENVIRONMENT.md)、[DESIGN-SOURCE](docs/DESIGN-SOURCE.md) 与 [EVIDENCE](docs/EVIDENCE.md)。初始仓库只有规则文件，没有应用代码，这是刻意设计，不是项目缺失。不要因为没有 pom.xml 或 package.json 就结束自动设置；依据环境合同，在任务独占目录编写最小探针并实际测试。
+## 每次云端实验
 
-准备 Java 25 JDK、Maven、真实 PostgreSQL（优先原生进程）、Node.js LTS、Git 及必要测试工具。真实验证编译构建、数据库事务、NUMERIC、正常重启、独立进程与锁竞争、固定设计 SHA 只读读取；安全条件允许时独立验证 Docker/Testcontainers、文件系统与 Playwright Chromium。不安装 Redis，不启动无关服务。
+由 Human 授权一个有意义的探索主题，ChatGPT 分配独立 exp/ 分支并登记 [在办实验](docs/RUNS.md)。Codex 自主探索、编码、运行、对照、制造反例。将本轮实际成果（可复现代码、测试、必要脱敏证据及简短 REPORT.md）全部交付到该实验分支，不写 main、不合并到 main。报告只提炼几个值得讨论的点；没有就如实说明。
 
-根据实际结果生成可重复的 Install script、Start skill、配置草稿与完整自检报告，注明真实版本、隔离措施、网络范围、测试失败及替代方案。**只准备环境，不开发产品、不写入 GitHub、不自行发布。** 发布后另以新任务核实恢复和必要依赖能力，不将准备会话的成功冒称新任务或正式工程验收通过。
+Human 与 ChatGPT 讨论是否吸纳；正式工作线另行授权落实。完成决议并确认无依赖后，删除该实验分支和在办记录。main 只保存规则及当前在办清单。详见 [WORKFLOW](docs/WORKFLOW.md)。
 
-## 阅读入口
+## Codex Cloud 环境
 
-| 文件 | 职责 |
-| --- | --- |
-| [AGENTS](AGENTS.md) | Codex 执行规则、授权和停止条件 |
-| [ENVIRONMENT](docs/ENVIRONMENT.md) | 自动配置、安装、启动、准入测试 |
-| [DESIGN-SOURCE](docs/DESIGN-SOURCE.md) | 正式设计只读来源、固定版本及有效合同 |
-| [ROADMAP](docs/ROADMAP.md) | 实验目标、风险优先级及路线 |
-| [EXPERIMENTS](docs/EXPERIMENTS.md) | 自主提取待验、任务及覆盖关系 |
-| [EVIDENCE](docs/EVIDENCE.md) | 实证、复现、独立审核及反馈 |
-| [WORKFLOW](docs/WORKFLOW.md) | 三方协作、并行、同步和当前停点 |
+只绑定本仓库。首次设置或必要重建时读取 [ENVIRONMENT](docs/ENVIRONMENT.md)，主动准备 Java 25 JDK、Maven、真实 PostgreSQL（原生优先）、Node.js LTS、Git，以及安全可用的 Docker/Testcontainers、Chromium 等工具，实际运行最小探针。没有 pom.xml/package.json 是有意的，不因此跳过准备。不安装 Redis 或无关服务。准备会话生成可审核 Install script、Start skill、草稿与测试报告；不自行发布、不写远端。已发布环境按需检查恢复，不重复完整安装及验证。
 
-正式项目为 [ddqqbb/qsp](https://github.com/ddqqbb/qsp)，正式设计在 docs/replan。本仓库非其 fork，不导入其历史、手册、代码或旧实验成果。Codex 根据任务主动从公开来源读取固定 Git SHA 的必要原文，仅保存路径、原编号、SHA 和必要实验引用，不将正式手册复制到本仓库。
+环境准入现为 PARTIAL_READY，核心工具据恢复报告可用；剩余边界见 WORKFLOW。Human 已取消最小域名白名单要求，但业务与 Git 安全边界不变。
 
-仓库公开，提交内容必须适宜公开。实验只使用独占合成数据和本地假平台，禁止真实账户、真实凭据、私有 API（包括只读）、真实交易、测试网、资金划转。任何实验授权都不是正式产品开发或 REAL 启用授权。
+## 规则入口
 
-所有工程验证初始均未执行。任务必须获得明确授权，见 WORKFLOW。
+- [AGENTS](AGENTS.md)：执行权限与安全。
+- [ENVIRONMENT](docs/ENVIRONMENT.md)：环境与资源。
+- [DESIGN-SOURCE](docs/DESIGN-SOURCE.md)：只读来源及有效合同。
+- [ROADMAP](docs/ROADMAP.md)：探路方向。
+- [EXPERIMENTS](docs/EXPERIMENTS.md)：自主实验。
+- [EVIDENCE](docs/EVIDENCE.md)：证据与精简反馈。
+- [WORKFLOW](docs/WORKFLOW.md)：分支、记录、决议及清理。
+- [RUNS](docs/RUNS.md)：仅当前在办实验。
+
+仓库公开。仅用合成数据和任务独占本地假平台，禁止真实账户、真实凭据、私有 API（包括只读）、真实发撤单、测试网或资金划转。实验许可不是正式产品开发或 REAL 启用许可。
