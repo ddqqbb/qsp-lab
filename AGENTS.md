@@ -2,7 +2,7 @@
 
 ## 启动
 
-- 只在 ddqqbb/qsp-lab 实验；正式 ddqqbb/qsp 的全部分支只读。读 README、docs/WORKFLOW.md、docs/EXPERIMENTS.md、docs/EVIDENCE.md、docs/DESIGN-SOURCE.md 及相关 ENVIRONMENT/ROADMAP。
+- 只在 ddqqbb/qsp-lab 实验；正式 ddqqbb/qsp 的全部分支只读。从实际最新 main 固定 SHA 读 README、docs/WORKFLOW.md、docs/EXPERIMENTS.md、docs/EVIDENCE.md、docs/DESIGN-SOURCE.md、RUNS 及相关 ENVIRONMENT/ROADMAP；实验分支所带旧规则/旧 RUNS 不代表当前状态。只读取得新规则，不为更新规则或记录而把 main 合并进实验分支；任务基座、授权范围及固定正式设计 SHA 不随 main 推进而暗改。
 - Human 授权的每次云端实验拥有唯一 exp/ 分支。先核实际仓库、HEAD、工作区、任务分支、设计 SHA、资源归属和授权；平台若从 main/work 启动，安全接入指定分支后才提交。不能覆盖未知成果或用旧任务自动启动。
 - 环境首次设置或更新是独立授权：按 ENVIRONMENT 临时验证和报告，不开发原型、不写远端、不自行发布。实验任务启动时按需检查已发布环境恢复，勿反复安装。
 
