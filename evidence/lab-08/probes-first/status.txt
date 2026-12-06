@@ -1,0 +1,1 @@
+PASS: requested Java 25 probes completed; scopes and limitations in REPORT.md.

@@ -1,0 +1,17 @@
+policy,layout,phase,trials,fact_p95_ms_median,fact_p95_ms_min,fact_p95_ms_max,live_started,live_model_committed,expired,not_started,opportunities,min_scope_phase_starts,max_scope_phase_starts
+FIFO,aligned,burst,3,216.536,188.253,227.627,472,461,11,104,576,6,7
+FIFO,aligned,normal,3,8.93,7.706,71.017,638,634,4,10,648,8,9
+FIFO,aligned,overload,3,161.689,156.342,169.708,607,451,156,329,936,7,12
+FIFO,aligned,recovery,3,50.527,45.993,55.674,852,852,0,12,864,11,12
+FIFO,natural,burst,3,238.868,216.926,249.507,480,467,13,120,600,6,8
+FIFO,natural,normal,3,2.732,2.591,2.795,600,600,0,0,600,8,9
+FIFO,natural,overload,3,141.57,139.67,157.459,606,437,169,294,900,7,10
+FIFO,natural,recovery,3,3.609,2.875,21.416,882,882,0,18,900,11,13
+RESERVED,aligned,burst,3,11.233,9.895,12.658,576,576,0,0,576,8,8
+RESERVED,aligned,normal,3,3.043,2.849,3.424,648,648,0,0,648,9,9
+RESERVED,aligned,overload,3,21.966,18.465,22.8,652,498,154,284,936,7,13
+RESERVED,aligned,recovery,3,4.689,4.251,5.023,852,852,0,12,864,11,12
+RESERVED,natural,burst,3,10.159,7.033,11.911,600,600,0,0,600,8,9
+RESERVED,natural,normal,3,2.671,2.65,2.879,600,600,0,0,600,8,9
+RESERVED,natural,overload,3,17.441,14.601,20.51,636,496,140,264,900,8,10
+RESERVED,natural,recovery,3,2.929,2.635,3.259,900,900,0,0,900,12,13

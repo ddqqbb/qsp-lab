@@ -1,0 +1,37 @@
+LOGIC	crossed-window	PASS;00 remains open across15;close16;no catchup15;next30
+LOGIC	actual-time	PASS;late-start retained evaluation=3;fixed expiry=15;equal expired
+LOGIC	context-binding	PASS;old control rejected;future observations continue;old completion cannot close new key
+LOGIC	unknown-and-fence	PASS;unknown/cancel retains slot;epoch blocks commit but requires explicit closure
+LOGIC	pause	PASS;pause10/resume16 misses15;mid-window pause explicitly conservative
+LOGIC	bounded-cursor	PASS;100000000 expired points represented by cursor/count;immutable plan;regression/overflow rejected
+LOGIC	fixture/ordinary_on_grid	PASS;ADMIT:0:0:15000000;COMMITTED;ADMIT:15000000:15000000:30000000;missed=0
+LOGIC	fixture/ordinary_late_three	PASS;ADMIT:0:3000000:15000000;missed=0
+LOGIC	fixture/ordinary_first_wake_sixteen	PASS;ADMIT:15000000:16000000:30000000;missed=1
+LOGIC	fixture/old_round_crosses_observed_point	PASS;ADMIT:0:0:15000000;NONE;EXPIRED;NONE;ADMIT:30000000:30000000:45000000;missed=1
+LOGIC	fixture/old_round_crosses_without_timer_callback	PASS;ADMIT:0:0:15000000;EXPIRED;NONE;ADMIT:30000000:30000000:45000000;missed=1
+LOGIC	fixture/pause_before_point_resume_after	PASS;ADMIT:0:0:15000000;COMMITTED;PAUSED;RESUMED;NONE;ADMIT:30000000:30000000:45000000;missed=1
+LOGIC	fixture/pause_ends_before_next_point	PASS;ADMIT:0:0:15000000;COMMITTED;PAUSED;RESUMED;ADMIT:15000000:15000000:30000000;missed=0
+LOGIC	fixture/completion_one_microsecond_before_boundary	PASS;ADMIT:0:0:15000000;COMMITTED;VALID;EXPIRED;ADMIT:15000000:15000000:30000000;missed=0
+LOGIC	fixture/completion_equal_boundary_is_expired	PASS;ADMIT:0:0:15000000;EXPIRED;NONE;ADMIT:30000000:30000000:45000000;missed=1
+LOGIC	fixture/late_start_never_extends_candidate	PASS;ADMIT:0:14000000:15000000;VALID;EXPIRED;EXPIRED;missed=1
+LOGIC	fixture/committed_history_survives_candidate_expiry	PASS;ADMIT:0:0:15000000;COMMITTED;EXPIRED;ADMIT:15000000:16000000:30000000;missed=0
+LOGIC	fixture/thread_exit_does_not_close_old_path	PASS;ADMIT:0:0:15000000;RESULT_UNKNOWN;NONE;EXPIRED;NONE;ADMIT:30000000:30000000:45000000;missed=1
+LOGIC	fixture/unknown_retains_path_across_two_points	PASS;ADMIT:0:0:15000000;RESULT_UNKNOWN;NONE;NONE;missed=2
+LOGIC	fixture/successful_key_not_recomputed	PASS;ADMIT:0:0:15000000;COMMITTED;NONE;ADMIT:15000000:15000000:30000000;missed=0
+LOGIC	fixture/nonzero_anchor_stays_fixed	PASS;ADMIT:7000000:10000000:22000000;COMMITTED;EXPIRED;ADMIT:22000000:22000000:37000000;missed=0
+LOGIC	FIXTURES	LIVE=15;BT_DEFERRED_TO_OWNER=2;not-counted-as-gate-PASS
+LOGIC	COMPLETE	assertions=84;model-only;no-durable-closure-claim
+history_fixture	bt_wall_clock_late_does_not_expire	PASS	seconds=3	stages=10	rounds=[0]
+history_fixture	bt_every_history_second_and_fixed_point	PASS	seconds=31	stages=96	rounds=[0, 15, 30]
+history_unknown	PASS	same-key-retry;retained-cross-task-slot;independent-work
+history_two_cursor_race	PASS	one-program-owner
+history_probe	PASS	415
+RUNTIME	occupied-workers/FIFO	PASS;observedActive=4;observedQueued=1;backgroundLimit=4;essentialBeforeRelease=false;nonpreemptive;no-strict-latency-claim
+RUNTIME	occupied-workers/RESERVED	PASS;observedActive=1;observedQueued=3;backgroundLimit=1;essentialBeforeRelease=true;nonpreemptive;no-strict-latency-claim
+RUNTIME	cancel-not-closure	PASS;realFutureCancel=true;realThreadExited=true;unknownRetained=true;independentScopeRan=true;logicalGridUs=0/15000000/30000000;missed15NotReplayed=true;closure=explicit-model-input;DBProof=NONE;logical-time-separate-from-wall-time
+RUNTIME	queue-cap/FIFO	PASS;peakQueue=32;accepted=36;completed=36;acceptedDropped=0
+RUNTIME	queue-cap/RESERVED	PASS;peakQueue=32;accepted=36;completed=36;acceptedDropped=0
+RUNTIME	byte-cap	PASS;peakJobBufferBytes=128;oversizedRejected=true;acceptedDropped=0;not-total-JVM-or-callback-memory
+RUNTIME	connection-cap	PASS;peakConnections=2;peakWorkers=3;syntheticFinitePhaseMs=2;real-DB=NOT_TESTED
+RUNTIME	COMPLETE	assertions=144;real-threads;closure-model-only;not-a-load-benchmark
+PROBES_PASS	logical oracle and actual thread probes; modeled closures only
