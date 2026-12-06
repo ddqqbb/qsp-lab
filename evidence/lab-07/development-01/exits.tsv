@@ -1,0 +1,7 @@
+command	exit_code
+compile	0
+owned_cluster_start	0
+pg-settings	0
+java	0
+owned_cluster_cleanup	0
+suite	2

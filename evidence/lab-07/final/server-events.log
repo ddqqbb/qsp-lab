@@ -1,0 +1,11 @@
+2026-12-06 13:02:00.772 UTC [11042] LOG:  database system was shut down at 2026-12-06 13:02:00 UTC
+2026-12-06 13:02:00.777 UTC [11039] LOG:  database system is ready to accept connections
+2026-12-06 13:02:03.157 UTC [11235] LOG:  unexpected EOF on client connection with an open transaction
+2026-12-06 13:02:09.272 UTC [11039] LOG:  received fast shutdown request
+2026-12-06 13:02:09.273 UTC [11039] LOG:  aborting any active transactions
+2026-12-06 13:02:09.326 UTC [11039] LOG:  database system is shut down
+2026-12-06 13:02:09.418 UTC [11666] LOG:  database system was shut down at 2026-12-06 13:02:09 UTC
+2026-12-06 13:02:09.423 UTC [11663] LOG:  database system is ready to accept connections
+2026-12-06 13:02:09.650 UTC [11663] LOG:  received fast shutdown request
+2026-12-06 13:02:09.651 UTC [11663] LOG:  aborting any active transactions
+2026-12-06 13:02:09.662 UTC [11663] LOG:  database system is shut down

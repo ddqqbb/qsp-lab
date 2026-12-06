@@ -1,0 +1,375 @@
+STATE	{"root":"ack","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"atomic_AFTER_APPLIED","current_revision":"r2","balance":1090,"applied_gross":1100,"applied_fee":10,"applied_pending":0,"applied_principal":1000,"applied_profit":90,"applied_net_profit":90,"current_pending":0,"current_principal":1000,"current_profit":90,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":2,"consumed_count":2}
+STATE	{"root":"atomic_AFTER_PROJECTION","current_revision":"r2","balance":1090,"applied_gross":1100,"applied_fee":10,"applied_pending":0,"applied_principal":1000,"applied_profit":90,"applied_net_profit":90,"current_pending":0,"current_principal":1000,"current_profit":90,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":2,"consumed_count":2}
+STATE	{"root":"atomic_AFTER_RECEIPT","current_revision":"r2","balance":1090,"applied_gross":1100,"applied_fee":10,"applied_pending":0,"applied_principal":1000,"applied_profit":90,"applied_net_profit":90,"current_pending":0,"current_principal":1000,"current_profit":90,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":2,"consumed_count":2}
+STATE	{"root":"atomic_AFTER_TARGETS","current_revision":"r2","balance":1090,"applied_gross":1100,"applied_fee":10,"applied_pending":0,"applied_principal":1000,"applied_profit":90,"applied_net_profit":90,"current_pending":0,"current_principal":1000,"current_profit":90,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":2,"consumed_count":2}
+STATE	{"root":"duplicate","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"fault_DROP_AFTER_COMMIT","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"fault_DROP_BEFORE_COMMIT","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"late","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"naive_absence","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"oracle_correction","current_revision":"r3","balance":1095,"applied_gross":1100,"applied_fee":5,"applied_pending":0,"applied_principal":1000,"applied_profit":95,"applied_net_profit":95,"current_pending":0,"current_principal":1000,"current_profit":95,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":3,"consumed_count":3}
+STATE	{"root":"oracle_dispute","current_revision":"r4","balance":1095,"applied_gross":1100,"applied_fee":5,"applied_pending":0,"applied_principal":1000,"applied_profit":95,"applied_net_profit":95,"current_pending":0,"current_principal":1000,"current_profit":95,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":4,"consumed_count":4}
+STATE	{"root":"other_ack_root","current_revision":null,"balance":0,"applied_gross":null,"applied_fee":null,"applied_pending":null,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":null,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"","final_mask":"","applied_mask":"","unresolved":"NOT_APPLIED","receipt_count":0,"consumed_count":0}
+STATE	{"root":"other_duplicate","current_revision":null,"balance":0,"applied_gross":null,"applied_fee":null,"applied_pending":null,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":null,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"","final_mask":"","applied_mask":"","unresolved":"NOT_APPLIED","receipt_count":0,"consumed_count":0}
+STATE	{"root":"resource_wait","current_revision":null,"balance":0,"applied_gross":null,"applied_fee":null,"applied_pending":null,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":null,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"","final_mask":"","applied_mask":"","unresolved":"NOT_APPLIED","receipt_count":0,"consumed_count":0}
+STATE	{"root":"revision","current_revision":"r4","balance":1095,"applied_gross":1100,"applied_fee":5,"applied_pending":0,"applied_principal":1000,"applied_profit":95,"applied_net_profit":95,"current_pending":0,"current_principal":1000,"current_profit":95,"fee_unresolved":false,"classification_trusted":true,"known_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","final_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","applied_mask":"COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT","unresolved":"","receipt_count":4,"consumed_count":4}
+STATE	{"root":"waiting_false","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+STATE	{"root":"waiting_true","current_revision":"r1","balance":1100,"applied_gross":1100,"applied_fee":null,"applied_pending":1100,"applied_principal":null,"applied_profit":null,"applied_net_profit":null,"current_pending":1100,"current_principal":null,"current_profit":null,"fee_unresolved":true,"classification_trusted":false,"known_mask":"COST,GROSS,PENDING","final_mask":"COST,GROSS,PENDING","applied_mask":"COST,GROSS,PENDING","unresolved":"FEE_AND_CLASSIFICATION_UNPROVEN","receipt_count":1,"consumed_count":1}
+OPERATION	ack/r1	ack	r1	1
+OPERATION	atomic_AFTER_APPLIED/r1	atomic_AFTER_APPLIED	r1	1
+OPERATION	atomic_AFTER_APPLIED/r2	atomic_AFTER_APPLIED	r2	2
+OPERATION	atomic_AFTER_PROJECTION/r1	atomic_AFTER_PROJECTION	r1	1
+OPERATION	atomic_AFTER_PROJECTION/r2	atomic_AFTER_PROJECTION	r2	2
+OPERATION	atomic_AFTER_RECEIPT/r1	atomic_AFTER_RECEIPT	r1	1
+OPERATION	atomic_AFTER_RECEIPT/r2	atomic_AFTER_RECEIPT	r2	2
+OPERATION	atomic_AFTER_TARGETS/r1	atomic_AFTER_TARGETS	r1	1
+OPERATION	atomic_AFTER_TARGETS/r2	atomic_AFTER_TARGETS	r2	2
+OPERATION	duplicate/r1	duplicate	r1	1
+OPERATION	fault_DROP_AFTER_COMMIT/r1	fault_DROP_AFTER_COMMIT	r1	1
+OPERATION	fault_DROP_BEFORE_COMMIT/r1	fault_DROP_BEFORE_COMMIT	r1	2
+OPERATION	late/r1	late	r1	2
+OPERATION	naive_absence/r1	naive_absence	r1	1
+OPERATION	oracle_correction/r1	oracle_correction	r1	1
+OPERATION	oracle_correction/r2	oracle_correction	r2	1
+OPERATION	oracle_correction/r3	oracle_correction	r3	1
+OPERATION	oracle_dispute/r1	oracle_dispute	r1	1
+OPERATION	oracle_dispute/r2	oracle_dispute	r2	1
+OPERATION	oracle_dispute/r3	oracle_dispute	r3	1
+OPERATION	oracle_dispute/r4	oracle_dispute	r4	1
+OPERATION	resource_wait/r1	resource_wait	r1	2
+OPERATION	revision/branch	revision	branch	1
+OPERATION	revision/r1	revision	r1	1
+OPERATION	revision/r2	revision	r2	1
+OPERATION	revision/r3	revision	r3	1
+OPERATION	revision/r4	revision	r4	1
+OPERATION	waiting_false/r1	waiting_false	r1	3
+OPERATION	waiting_true/r1	waiting_true	r1	1
+FACT	ack	r1		source/ack	r1	1100		1000
+FACT	ack	r2	r1	source/ack	r2	1100	10	1000
+FACT	atomic_AFTER_APPLIED	r1		source/atomic_AFTER_APPLIED	r1	1100		1000
+FACT	atomic_AFTER_APPLIED	r2	r1	source/atomic_AFTER_APPLIED	r2	1100	10	1000
+FACT	atomic_AFTER_PROJECTION	r1		source/atomic_AFTER_PROJECTION	r1	1100		1000
+FACT	atomic_AFTER_PROJECTION	r2	r1	source/atomic_AFTER_PROJECTION	r2	1100	10	1000
+FACT	atomic_AFTER_RECEIPT	r1		source/atomic_AFTER_RECEIPT	r1	1100		1000
+FACT	atomic_AFTER_RECEIPT	r2	r1	source/atomic_AFTER_RECEIPT	r2	1100	10	1000
+FACT	atomic_AFTER_TARGETS	r1		source/atomic_AFTER_TARGETS	r1	1100		1000
+FACT	atomic_AFTER_TARGETS	r2	r1	source/atomic_AFTER_TARGETS	r2	1100	10	1000
+FACT	duplicate	r1		source/duplicate	r1	1100		1000
+FACT	fault_DROP_AFTER_COMMIT	r1		source/fault_DROP_AFTER_COMMIT	r1	1100		1000
+FACT	fault_DROP_BEFORE_COMMIT	r1		source/fault_DROP_BEFORE_COMMIT	r1	1100		1000
+FACT	late	r1		source/late	r1	1100		1000
+FACT	naive_absence	r1		source/naive_absence	r1	1100		1000
+FACT	oracle_correction	r1		source/oracle_correction	r1	1100		1000
+FACT	oracle_correction	r2	r1	source/oracle_correction	r2	1100	10	1000
+FACT	oracle_correction	r3	r2	source/oracle_correction	r3	1100	5	1000
+FACT	oracle_dispute	r1		source/oracle_dispute	r1	1100		1000
+FACT	oracle_dispute	r2	r1	source/oracle_dispute	r2	1100	10	1000
+FACT	oracle_dispute	r3	r2	source/oracle_dispute	r3	1100		1000
+FACT	oracle_dispute	r4	r3	source/oracle_dispute	r4	1100	5	1000
+FACT	other_ack_root	r1		source/other_ack_root	r1	1100		1000
+FACT	other_duplicate	r1		source/other_duplicate	r1	1100		1000
+FACT	resource_wait	r1		source/resource_wait	r1	1100		1000
+FACT	revision	branch	r1	source/revision	branch	1100	20	1000
+FACT	revision	r1		source/revision	r1	1100		1000
+FACT	revision	r2	r1	source/revision	r2	1100	10	1000
+FACT	revision	r3	r2	source/revision	r3	1100	5	1000
+FACT	revision	r4	r3	source/revision	r4	1100	5	1000
+FACT	waiting_false	r1		source/waiting_false	r1	1100		1000
+FACT	waiting_true	r1		source/waiting_true	r1	1100		1000
+TARGET	ack	COST	1000	t	t	r1
+TARGET	ack	FEE		f	f	r1
+TARGET	ack	GROSS	1100	t	t	r1
+TARGET	ack	NET_PROFIT		f	f	r1
+TARGET	ack	PENDING	1100	t	t	r1
+TARGET	ack	PRINCIPAL		f	f	r1
+TARGET	ack	PROFIT		f	f	r1
+TARGET	atomic_AFTER_APPLIED	COST	1000	t	t	r2
+TARGET	atomic_AFTER_APPLIED	FEE	-10	t	t	r2
+TARGET	atomic_AFTER_APPLIED	GROSS	1100	t	t	r2
+TARGET	atomic_AFTER_APPLIED	NET_PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_APPLIED	PENDING	0	t	t	r2
+TARGET	atomic_AFTER_APPLIED	PRINCIPAL	1000	t	t	r2
+TARGET	atomic_AFTER_APPLIED	PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	COST	1000	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	FEE	-10	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	GROSS	1100	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	NET_PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	PENDING	0	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	PRINCIPAL	1000	t	t	r2
+TARGET	atomic_AFTER_PROJECTION	PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	COST	1000	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	FEE	-10	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	GROSS	1100	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	NET_PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	PENDING	0	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	PRINCIPAL	1000	t	t	r2
+TARGET	atomic_AFTER_RECEIPT	PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_TARGETS	COST	1000	t	t	r2
+TARGET	atomic_AFTER_TARGETS	FEE	-10	t	t	r2
+TARGET	atomic_AFTER_TARGETS	GROSS	1100	t	t	r2
+TARGET	atomic_AFTER_TARGETS	NET_PROFIT	90	t	t	r2
+TARGET	atomic_AFTER_TARGETS	PENDING	0	t	t	r2
+TARGET	atomic_AFTER_TARGETS	PRINCIPAL	1000	t	t	r2
+TARGET	atomic_AFTER_TARGETS	PROFIT	90	t	t	r2
+TARGET	duplicate	COST	1000	t	t	r1
+TARGET	duplicate	FEE		f	f	r1
+TARGET	duplicate	GROSS	1100	t	t	r1
+TARGET	duplicate	NET_PROFIT		f	f	r1
+TARGET	duplicate	PENDING	1100	t	t	r1
+TARGET	duplicate	PRINCIPAL		f	f	r1
+TARGET	duplicate	PROFIT		f	f	r1
+TARGET	fault_DROP_AFTER_COMMIT	COST	1000	t	t	r1
+TARGET	fault_DROP_AFTER_COMMIT	FEE		f	f	r1
+TARGET	fault_DROP_AFTER_COMMIT	GROSS	1100	t	t	r1
+TARGET	fault_DROP_AFTER_COMMIT	NET_PROFIT		f	f	r1
+TARGET	fault_DROP_AFTER_COMMIT	PENDING	1100	t	t	r1
+TARGET	fault_DROP_AFTER_COMMIT	PRINCIPAL		f	f	r1
+TARGET	fault_DROP_AFTER_COMMIT	PROFIT		f	f	r1
+TARGET	fault_DROP_BEFORE_COMMIT	COST	1000	t	t	r1
+TARGET	fault_DROP_BEFORE_COMMIT	FEE		f	f	r1
+TARGET	fault_DROP_BEFORE_COMMIT	GROSS	1100	t	t	r1
+TARGET	fault_DROP_BEFORE_COMMIT	NET_PROFIT		f	f	r1
+TARGET	fault_DROP_BEFORE_COMMIT	PENDING	1100	t	t	r1
+TARGET	fault_DROP_BEFORE_COMMIT	PRINCIPAL		f	f	r1
+TARGET	fault_DROP_BEFORE_COMMIT	PROFIT		f	f	r1
+TARGET	late	COST	1000	t	t	r1
+TARGET	late	FEE		f	f	r1
+TARGET	late	GROSS	1100	t	t	r1
+TARGET	late	NET_PROFIT		f	f	r1
+TARGET	late	PENDING	1100	t	t	r1
+TARGET	late	PRINCIPAL		f	f	r1
+TARGET	late	PROFIT		f	f	r1
+TARGET	naive_absence	COST	1000	t	t	r1
+TARGET	naive_absence	FEE		f	f	r1
+TARGET	naive_absence	GROSS	1100	t	t	r1
+TARGET	naive_absence	NET_PROFIT		f	f	r1
+TARGET	naive_absence	PENDING	1100	t	t	r1
+TARGET	naive_absence	PRINCIPAL		f	f	r1
+TARGET	naive_absence	PROFIT		f	f	r1
+TARGET	oracle_correction	COST	1000	t	t	r3
+TARGET	oracle_correction	FEE	-5	t	t	r3
+TARGET	oracle_correction	GROSS	1100	t	t	r3
+TARGET	oracle_correction	NET_PROFIT	95	t	t	r3
+TARGET	oracle_correction	PENDING	0	t	t	r3
+TARGET	oracle_correction	PRINCIPAL	1000	t	t	r3
+TARGET	oracle_correction	PROFIT	95	t	t	r3
+TARGET	oracle_dispute	COST	1000	t	t	r4
+TARGET	oracle_dispute	FEE	-5	t	t	r4
+TARGET	oracle_dispute	GROSS	1100	t	t	r4
+TARGET	oracle_dispute	NET_PROFIT	95	t	t	r4
+TARGET	oracle_dispute	PENDING	0	t	t	r4
+TARGET	oracle_dispute	PRINCIPAL	1000	t	t	r4
+TARGET	oracle_dispute	PROFIT	95	t	t	r4
+TARGET	revision	COST	1000	t	t	r4
+TARGET	revision	FEE	-5	t	t	r4
+TARGET	revision	GROSS	1100	t	t	r4
+TARGET	revision	NET_PROFIT	95	t	t	r4
+TARGET	revision	PENDING	0	t	t	r4
+TARGET	revision	PRINCIPAL	1000	t	t	r4
+TARGET	revision	PROFIT	95	t	t	r4
+TARGET	waiting_false	COST	1000	t	t	r1
+TARGET	waiting_false	FEE		f	f	r1
+TARGET	waiting_false	GROSS	1100	t	t	r1
+TARGET	waiting_false	NET_PROFIT		f	f	r1
+TARGET	waiting_false	PENDING	1100	t	t	r1
+TARGET	waiting_false	PRINCIPAL		f	f	r1
+TARGET	waiting_false	PROFIT		f	f	r1
+TARGET	waiting_true	COST	1000	t	t	r1
+TARGET	waiting_true	FEE		f	f	r1
+TARGET	waiting_true	GROSS	1100	t	t	r1
+TARGET	waiting_true	NET_PROFIT		f	f	r1
+TARGET	waiting_true	PENDING	1100	t	t	r1
+TARGET	waiting_true	PRINCIPAL		f	f	r1
+TARGET	waiting_true	PROFIT		f	f	r1
+APPLIED	ack	COST	1000	r1
+APPLIED	ack	GROSS	1100	r1
+APPLIED	ack	PENDING	1100	r1
+APPLIED	atomic_AFTER_APPLIED	COST	1000	r2
+APPLIED	atomic_AFTER_APPLIED	FEE	-10	r2
+APPLIED	atomic_AFTER_APPLIED	GROSS	1100	r2
+APPLIED	atomic_AFTER_APPLIED	NET_PROFIT	90	r2
+APPLIED	atomic_AFTER_APPLIED	PENDING	0	r2
+APPLIED	atomic_AFTER_APPLIED	PRINCIPAL	1000	r2
+APPLIED	atomic_AFTER_APPLIED	PROFIT	90	r2
+APPLIED	atomic_AFTER_PROJECTION	COST	1000	r2
+APPLIED	atomic_AFTER_PROJECTION	FEE	-10	r2
+APPLIED	atomic_AFTER_PROJECTION	GROSS	1100	r2
+APPLIED	atomic_AFTER_PROJECTION	NET_PROFIT	90	r2
+APPLIED	atomic_AFTER_PROJECTION	PENDING	0	r2
+APPLIED	atomic_AFTER_PROJECTION	PRINCIPAL	1000	r2
+APPLIED	atomic_AFTER_PROJECTION	PROFIT	90	r2
+APPLIED	atomic_AFTER_RECEIPT	COST	1000	r2
+APPLIED	atomic_AFTER_RECEIPT	FEE	-10	r2
+APPLIED	atomic_AFTER_RECEIPT	GROSS	1100	r2
+APPLIED	atomic_AFTER_RECEIPT	NET_PROFIT	90	r2
+APPLIED	atomic_AFTER_RECEIPT	PENDING	0	r2
+APPLIED	atomic_AFTER_RECEIPT	PRINCIPAL	1000	r2
+APPLIED	atomic_AFTER_RECEIPT	PROFIT	90	r2
+APPLIED	atomic_AFTER_TARGETS	COST	1000	r2
+APPLIED	atomic_AFTER_TARGETS	FEE	-10	r2
+APPLIED	atomic_AFTER_TARGETS	GROSS	1100	r2
+APPLIED	atomic_AFTER_TARGETS	NET_PROFIT	90	r2
+APPLIED	atomic_AFTER_TARGETS	PENDING	0	r2
+APPLIED	atomic_AFTER_TARGETS	PRINCIPAL	1000	r2
+APPLIED	atomic_AFTER_TARGETS	PROFIT	90	r2
+APPLIED	duplicate	COST	1000	r1
+APPLIED	duplicate	GROSS	1100	r1
+APPLIED	duplicate	PENDING	1100	r1
+APPLIED	fault_DROP_AFTER_COMMIT	COST	1000	r1
+APPLIED	fault_DROP_AFTER_COMMIT	GROSS	1100	r1
+APPLIED	fault_DROP_AFTER_COMMIT	PENDING	1100	r1
+APPLIED	fault_DROP_BEFORE_COMMIT	COST	1000	r1
+APPLIED	fault_DROP_BEFORE_COMMIT	GROSS	1100	r1
+APPLIED	fault_DROP_BEFORE_COMMIT	PENDING	1100	r1
+APPLIED	late	COST	1000	r1
+APPLIED	late	GROSS	1100	r1
+APPLIED	late	PENDING	1100	r1
+APPLIED	naive_absence	COST	1000	r1
+APPLIED	naive_absence	GROSS	1100	r1
+APPLIED	naive_absence	PENDING	1100	r1
+APPLIED	oracle_correction	COST	1000	r3
+APPLIED	oracle_correction	FEE	-5	r3
+APPLIED	oracle_correction	GROSS	1100	r3
+APPLIED	oracle_correction	NET_PROFIT	95	r3
+APPLIED	oracle_correction	PENDING	0	r3
+APPLIED	oracle_correction	PRINCIPAL	1000	r3
+APPLIED	oracle_correction	PROFIT	95	r3
+APPLIED	oracle_dispute	COST	1000	r4
+APPLIED	oracle_dispute	FEE	-5	r4
+APPLIED	oracle_dispute	GROSS	1100	r4
+APPLIED	oracle_dispute	NET_PROFIT	95	r4
+APPLIED	oracle_dispute	PENDING	0	r4
+APPLIED	oracle_dispute	PRINCIPAL	1000	r4
+APPLIED	oracle_dispute	PROFIT	95	r4
+APPLIED	revision	COST	1000	r4
+APPLIED	revision	FEE	-5	r4
+APPLIED	revision	GROSS	1100	r4
+APPLIED	revision	NET_PROFIT	95	r4
+APPLIED	revision	PENDING	0	r4
+APPLIED	revision	PRINCIPAL	1000	r4
+APPLIED	revision	PROFIT	95	r4
+APPLIED	waiting_false	COST	1000	r1
+APPLIED	waiting_false	GROSS	1100	r1
+APPLIED	waiting_false	PENDING	1100	r1
+APPLIED	waiting_true	COST	1000	r1
+APPLIED	waiting_true	GROSS	1100	r1
+APPLIED	waiting_true	PENDING	1100	r1
+RECEIPT	receipt/ack/r1	ack/r1	ack	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/atomic_AFTER_APPLIED/r1	atomic_AFTER_APPLIED/r1	atomic_AFTER_APPLIED	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/atomic_AFTER_APPLIED/r2	atomic_AFTER_APPLIED/r2	atomic_AFTER_APPLIED	r2	r2	APPLIED	-10	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/atomic_AFTER_PROJECTION/r1	atomic_AFTER_PROJECTION/r1	atomic_AFTER_PROJECTION	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/atomic_AFTER_PROJECTION/r2	atomic_AFTER_PROJECTION/r2	atomic_AFTER_PROJECTION	r2	r2	APPLIED	-10	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/atomic_AFTER_RECEIPT/r1	atomic_AFTER_RECEIPT/r1	atomic_AFTER_RECEIPT	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/atomic_AFTER_RECEIPT/r2	atomic_AFTER_RECEIPT/r2	atomic_AFTER_RECEIPT	r2	r2	APPLIED	-10	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/atomic_AFTER_TARGETS/r1	atomic_AFTER_TARGETS/r1	atomic_AFTER_TARGETS	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/atomic_AFTER_TARGETS/r2	atomic_AFTER_TARGETS/r2	atomic_AFTER_TARGETS	r2	r2	APPLIED	-10	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/duplicate/r1	duplicate/r1	duplicate	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/fault_DROP_AFTER_COMMIT/r1	fault_DROP_AFTER_COMMIT/r1	fault_DROP_AFTER_COMMIT	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/fault_DROP_BEFORE_COMMIT/r1	fault_DROP_BEFORE_COMMIT/r1	fault_DROP_BEFORE_COMMIT	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/late/r1	late/r1	late	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/naive_absence/r1	naive_absence/r1	naive_absence	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/oracle_correction/r1	oracle_correction/r1	oracle_correction	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/oracle_correction/r2	oracle_correction/r2	oracle_correction	r2	r2	APPLIED	-10	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/oracle_correction/r3	oracle_correction/r3	oracle_correction	r3	r3	APPLIED	5	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/oracle_dispute/r1	oracle_dispute/r1	oracle_dispute	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/oracle_dispute/r2	oracle_dispute/r2	oracle_dispute	r2	r2	APPLIED	-10	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/oracle_dispute/r3	oracle_dispute/r3	oracle_dispute	r3	r3	PENDING_EVIDENCE	0	COST,GROSS	COST,GROSS	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/oracle_dispute/r4	oracle_dispute/r4	oracle_dispute	r4	r4	APPLIED	5	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/revision/r1	revision/r1	revision	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/revision/r2	revision/r2	revision	r2	r3	ALREADY_APPLIED	0	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/revision/r3	revision/r3	revision	r3	r3	APPLIED	-5	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/revision/r4	revision/r4	revision	r4	r4	APPLIED	0	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+RECEIPT	receipt/waiting_false/r1	waiting_false/r1	waiting_false	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+RECEIPT	receipt/waiting_true/r1	waiting_true/r1	waiting_true	r1	r1	PENDING_EVIDENCE	1100	COST,GROSS,PENDING	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	ack	r1	source/ack	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	atomic_AFTER_APPLIED	r1	source/atomic_AFTER_APPLIED	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	atomic_AFTER_APPLIED	r2	source/atomic_AFTER_APPLIED	r2	r2	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	atomic_AFTER_PROJECTION	r1	source/atomic_AFTER_PROJECTION	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	atomic_AFTER_PROJECTION	r2	source/atomic_AFTER_PROJECTION	r2	r2	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	atomic_AFTER_RECEIPT	r1	source/atomic_AFTER_RECEIPT	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	atomic_AFTER_RECEIPT	r2	source/atomic_AFTER_RECEIPT	r2	r2	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	atomic_AFTER_TARGETS	r1	source/atomic_AFTER_TARGETS	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	atomic_AFTER_TARGETS	r2	source/atomic_AFTER_TARGETS	r2	r2	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	duplicate	r1	source/duplicate	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	fault_DROP_AFTER_COMMIT	r1	source/fault_DROP_AFTER_COMMIT	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	fault_DROP_BEFORE_COMMIT	r1	source/fault_DROP_BEFORE_COMMIT	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	late	r1	source/late	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	naive_absence	r1	source/naive_absence	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	oracle_correction	r1	source/oracle_correction	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	oracle_correction	r2	source/oracle_correction	r2	r2	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	oracle_correction	r3	source/oracle_correction	r3	r3	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	oracle_dispute	r1	source/oracle_dispute	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	oracle_dispute	r2	source/oracle_dispute	r2	r2	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	oracle_dispute	r3	source/oracle_dispute	r3	r3	COST,GROSS	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	oracle_dispute	r4	source/oracle_dispute	r4	r4	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	revision	r1	source/revision	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	revision	r2	source/revision	r2	r3	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	revision	r3	source/revision	r3	r3	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	revision	r4	source/revision	r4	r4	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	COST,FEE,GROSS,NET_PROFIT,PENDING,PRINCIPAL,PROFIT	
+CONSUMED	waiting_false	r1	source/waiting_false	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+CONSUMED	waiting_true	r1	source/waiting_true	r1	r1	COST,GROSS,PENDING	COST,GROSS,PENDING	FEE_AND_CLASSIFICATION_UNPROVEN
+DELIVERY	ack	r1	f	receipt/ack/r1
+DELIVERY	ack	r2	t	
+DELIVERY	atomic_AFTER_APPLIED	r1	t	
+DELIVERY	atomic_AFTER_APPLIED	r2	t	
+DELIVERY	atomic_AFTER_PROJECTION	r1	t	
+DELIVERY	atomic_AFTER_PROJECTION	r2	t	
+DELIVERY	atomic_AFTER_RECEIPT	r1	t	
+DELIVERY	atomic_AFTER_RECEIPT	r2	t	
+DELIVERY	atomic_AFTER_TARGETS	r1	t	
+DELIVERY	atomic_AFTER_TARGETS	r2	t	
+DELIVERY	duplicate	r1	t	
+DELIVERY	fault_DROP_AFTER_COMMIT	r1	t	
+DELIVERY	fault_DROP_BEFORE_COMMIT	r1	t	
+DELIVERY	late	r1	t	
+DELIVERY	naive_absence	r1	t	
+DELIVERY	oracle_correction	r1	t	
+DELIVERY	oracle_correction	r2	t	
+DELIVERY	oracle_correction	r3	t	
+DELIVERY	oracle_dispute	r1	t	
+DELIVERY	oracle_dispute	r2	t	
+DELIVERY	oracle_dispute	r3	t	
+DELIVERY	oracle_dispute	r4	t	
+DELIVERY	other_ack_root	r1	t	
+DELIVERY	other_duplicate	r1	t	
+DELIVERY	resource_wait	r1	t	
+DELIVERY	revision	branch	t	
+DELIVERY	revision	r1	t	
+DELIVERY	revision	r2	t	
+DELIVERY	revision	r3	t	
+DELIVERY	revision	r4	t	
+DELIVERY	waiting_false	r1	t	
+DELIVERY	waiting_true	r1	t	
+IMPACT	ack	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	ack	r2	f	UNAPPLIED
+IMPACT	atomic_AFTER_APPLIED	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	atomic_AFTER_APPLIED	r2	t	
+IMPACT	atomic_AFTER_PROJECTION	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	atomic_AFTER_PROJECTION	r2	t	
+IMPACT	atomic_AFTER_RECEIPT	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	atomic_AFTER_RECEIPT	r2	t	
+IMPACT	atomic_AFTER_TARGETS	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	atomic_AFTER_TARGETS	r2	t	
+IMPACT	duplicate	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	fault_DROP_AFTER_COMMIT	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	fault_DROP_BEFORE_COMMIT	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	late	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	naive_absence	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	oracle_correction	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	oracle_correction	r2	t	
+IMPACT	oracle_correction	r3	t	
+IMPACT	oracle_dispute	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	oracle_dispute	r2	t	
+IMPACT	oracle_dispute	r3	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	oracle_dispute	r4	t	
+IMPACT	other_ack_root	r1	f	UNAPPLIED
+IMPACT	other_duplicate	r1	f	UNAPPLIED
+IMPACT	resource_wait	r1	f	UNAPPLIED
+IMPACT	revision	branch	f	UNAPPLIED
+IMPACT	revision	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	revision	r2	t	
+IMPACT	revision	r3	t	
+IMPACT	revision	r4	t	
+IMPACT	waiting_false	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN
+IMPACT	waiting_true	r1	t	FEE_AND_CLASSIFICATION_UNPROVEN

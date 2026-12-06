@@ -1,0 +1,12 @@
+command	exit_code
+compile	0
+owned_cluster_start	0
+pg-settings	0
+java	0
+readback	0
+normal_stop	0
+normal_restart	0
+restart-readback	0
+restart_readback_equal	0
+owned_cluster_cleanup	0
+suite	0

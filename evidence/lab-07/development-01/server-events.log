@@ -1,0 +1,6 @@
+2026-12-06 12:59:04.911 UTC [10188] LOG:  database system was shut down at 2026-12-06 12:59:04 UTC
+2026-12-06 12:59:04.916 UTC [10185] LOG:  database system is ready to accept connections
+2026-12-06 12:59:07.383 UTC [10394] LOG:  unexpected EOF on client connection with an open transaction
+2026-12-06 12:59:12.885 UTC [10185] LOG:  received fast shutdown request
+2026-12-06 12:59:12.886 UTC [10185] LOG:  aborting any active transactions
+2026-12-06 12:59:12.937 UTC [10185] LOG:  database system is shut down

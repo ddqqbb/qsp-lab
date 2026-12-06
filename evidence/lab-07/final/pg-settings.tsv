@@ -1,0 +1,7 @@
+fsync	on
+listen_addresses	127.0.0.1
+max_connections	20
+port	43221
+server_version	17.12 (Debian 17.12-0+deb13u1)
+shared_buffers	4096
+synchronous_commit	on
