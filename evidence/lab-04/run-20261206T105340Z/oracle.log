@@ -1,0 +1,2 @@
+ORACLE_NEGATIVE_CONTROL	naive_binary=1001/10	true_minimum=100	sumceil=2	ceil_sum=1
+ORACLE	seed=5119748	aligned_seed=81915969	cases=626	finite_tick_checks=18338	FOUND=259	NO_SOLUTION=342	STATIC_REJECT=3	UNKNOWN=22

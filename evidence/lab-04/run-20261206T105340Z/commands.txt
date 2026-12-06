@@ -1,0 +1,4 @@
+timeout --kill-after=2s 30s python3 /workspace/qsp-lab-lab04/fixtures/lab-04/oracle.py --check
+/workspace/qsp-onboarding/java/tools/jdk/bin/javac --release 25 -d /tmp/lab04-build.O8bxjE /workspace/qsp-lab-lab04/experiments/lab-04/src/ExactExit.java /workspace/qsp-lab-lab04/experiments/lab-04/src/FeeBoundsProbe.java /workspace/qsp-lab-lab04/experiments/lab-04/src/SolverProbe.java
+timeout --kill-after=2s 45s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -cp /tmp/lab04-build.O8bxjE SolverProbe /workspace/qsp-lab-lab04/fixtures/lab-04/cases.tsv
+timeout --kill-after=2s 30s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -cp /tmp/lab04-build.O8bxjE FeeBoundsProbe

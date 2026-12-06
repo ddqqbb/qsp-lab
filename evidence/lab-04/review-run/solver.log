@@ -1,0 +1,8 @@
+ORACLE	PASS	cases=626;algorithm-checks=1878;max-intermediate-bits=180
+ORACLE_COST	SCAN	work=60707;visited=7191
+ORACLE_COST	JUMP	work=23498;visited=1987
+ORACLE_COST	STRUCTURED	work=20510;visited=1421
+COUNTEREXAMPLE	blind-binary	DETECTED	returned=100.10;previous=100.09-fails;true-minimum=100
+QUOTE	PASS	minimum=100;bid=100.01;chosen=100.01;exact-result=BLOCKED;no-repricing
+LIMITS	PASS	work/bit/deadline=>RESOURCE_LIMIT;unproven-domain=>UNKNOWN;executable-price=none
+REVIEW	PASS	independent-focused-rerun;no-benchmarks

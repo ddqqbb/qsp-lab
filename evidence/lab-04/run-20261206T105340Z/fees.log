@@ -1,0 +1,7 @@
+FEE	uniform-tight-witness	PASS	cases=360;A=0-or-K=0=>0;positive-bound-already-tight
+FEE	lattice-oracle	PASS	cases=520;strictly-tighter=161;all-splits-at-most-K-enumerated=true
+FEE	additional-evidence-required	PASS	A=1,K=4,h=10,delta=1;lattice=10;continuous=40
+FEE	mixed-counterexample	DETECTED	A=7,K=2,Hu=1,Hb=0.7;x=2.01/4.99;actual=8.6;max-pure=8;shared=9;oracle-allocations=984204
+FEE	missing-K	PASS	no-other-cap=>UNKNOWN;A=1,h=1,100-positive-parts=>100;zero-A=>0
+FEE	big-integer-bench	PASS	warmup=200;calls=1000;elapsed-ns=22411632;input-decimal-digits=1001;max-rational-bits=3336;formula=constant-in-K
+FEE	totals	PASS	oracle-allocations=1052740;oracle-round-evaluations=2060864;formula-calls=2605;elapsed-ns=149514809

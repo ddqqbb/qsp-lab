@@ -1,0 +1,6 @@
+f223ff93fa8f12c8a83b0fbc6345e53cf14b05905053399c3af7cfb1d684ef52  experiments/lab-04/src/ExactExit.java
+4339cddd19d22e1d6556e6d3271f3bd71bb07e544e3e508a950cafb26738f053  experiments/lab-04/src/FeeBoundsProbe.java
+cf8f4ae997d41ac79c3425b342651ba4e0fda40f047cd8dbfb89525e7c58d391  experiments/lab-04/src/SolverProbe.java
+c3bca852ae1b19fe7174ec0c09820e496aaa1e11904ffdada7f4906055107ca1  experiments/lab-04/run.sh
+075844acba56e1a627c530a07a57d16120d0e7163faab107bc2610df45635c56  fixtures/lab-04/cases.tsv
+50390c8495cba682090798c677f492da057c91ab483ef8901edf0c0f14cd957b  fixtures/lab-04/oracle.py
