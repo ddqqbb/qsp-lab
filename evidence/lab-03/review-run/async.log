@@ -1,0 +1,4 @@
+ASYNC	returned_before_transport	PASS	queued=1; subscriptions_at_return=0; requests_at_return=0; final_requests=1
+ASYNC	request_does_not_freeze_publisher	PASS	COUNTEREXAMPLE: before -> after! after sendAsync returned
+ASYNC	future_cancel_before_dispatch	PASS	cancel=true; subscriptions=0; requests=0; client_terminated=true
+ASYNC	async_api_can_block_gate	PASS	executor.execute_on_caller=true; gate_held=true; control_cannot_acquire=true

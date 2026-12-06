@@ -1,0 +1,171 @@
+{
+  "java.net.http/module-info.java": {
+    "sha256": "eae95264b00ecc5cf53bf2ef66a9f4cfe6d267978a6b29eb6fbe98522c7ff6ce",
+    "locations": [
+      {
+        "line": 64,
+        "text": "* <li><p><b>{@systemProperty jdk.httpclient.disableRetryConnect}</b> (default: false)<br>"
+      },
+      {
+        "line": 68,
+        "text": "* <li><p><b>{@systemProperty jdk.httpclient.enableAllMethodRetry}</b> (default: false)<br>"
+      },
+      {
+        "line": 146,
+        "text": "* <li><p><b>{@systemProperty jdk.httpclient.redirects.retrylimit}</b> (default: 5)<br>"
+      }
+    ]
+  },
+  "java.net.http/jdk/internal/net/http/MultiExchange.java": {
+    "sha256": "40b8445d6ed40816aaac38693b98c8af5b0d2a5638972c654a1c5683d9b2e4e8",
+    "locations": [
+      {
+        "line": 97,
+        "text": "static final int max_attempts = Utils.getIntegerNetProperty("
+      },
+      {
+        "line": 417,
+        "text": "if (attempts.incrementAndGet() > max_attempts) {"
+      },
+      {
+        "line": 508,
+        "text": "static final boolean RETRY_CONNECT = !disableRetryConnect();"
+      },
+      {
+        "line": 558,
+        "text": "final boolean retryAsUnprocessed = exchImpl != null && exchImpl.isUnprocessedByPeer();"
+      },
+      {
+        "line": 563,
+        "text": "} else if (retryAsUnprocessed || retryOnFailure(t)) {"
+      },
+      {
+        "line": 570,
+        "text": "if (!retryAsUnprocessed && !canRetryRequest(currentreq)) {"
+      }
+    ]
+  },
+  "java.net.http/jdk/internal/net/http/PlainHttpConnection.java": {
+    "sha256": "f792a8fe0dfa1e9bc8dd2d34ff08f6bad4c75e239a17678f40bd84208d2b3321",
+    "locations": [
+      {
+        "line": 284,
+        "text": "private boolean canRetryConnect(Throwable e) {"
+      },
+      {
+        "line": 285,
+        "text": "if (!MultiExchange.RETRY_CONNECT) return false;"
+      }
+    ]
+  },
+  "java.net.http/jdk/internal/net/http/HttpClientImpl.java": {
+    "sha256": "96a324d730c5a8cadebd374e1c12899a87f0a7229d7d00d5c07e2a11b0dd1ace",
+    "locations": [
+      {
+        "line": 966,
+        "text": "Executor exchangeExecutor)    {"
+      },
+      {
+        "line": 1015,
+        "text": "CompletableFuture<HttpResponse<T>> mexCf = mex.responseAsync(executor);"
+      }
+    ]
+  },
+  "java.base/sun/net/www/http/HttpClient.java": {
+    "sha256": "ee14458b9a06b805a1b555211f0712fb04f84dd1c491311783dcc08b3cbf9164",
+    "locations": [
+      {
+        "line": 67,
+        "text": "// true if we are in streaming mode (fixed length or chunked)"
+      },
+      {
+        "line": 68,
+        "text": "boolean streaming;"
+      },
+      {
+        "line": 71,
+        "text": "boolean failedOnce = false;"
+      },
+      {
+        "line": 107,
+        "text": "// retryPostProp is true by default so as to preserve behavior"
+      },
+      {
+        "line": 109,
+        "text": "private static final boolean retryPostProp;"
+      },
+      {
+        "line": 222,
+        "text": "retryPostProp = Boolean.parseBoolean(retryPost);"
+      },
+      {
+        "line": 224,
+        "text": "retryPostProp = true;"
+      },
+      {
+        "line": 345,
+        "text": "httpuc.streaming() &&"
+      },
+      {
+        "line": 710,
+        "text": "boolean streaming) throws IOException {"
+      },
+      {
+        "line": 711,
+        "text": "this.streaming = streaming;"
+      },
+      {
+        "line": 746,
+        "text": "if (!failedOnce && requests != null) {"
+      },
+      {
+        "line": 749,
+        "text": "failedOnce = true;"
+      },
+      {
+        "line": 751,
+        "text": "|| streaming"
+      },
+      {
+        "line": 754,
+        "text": "&& !retryPostProp)) {"
+      },
+      {
+        "line": 914,
+        "text": "if (!failedOnce && requests != null) {"
+      },
+      {
+        "line": 915,
+        "text": "failedOnce = true;"
+      },
+      {
+        "line": 917,
+        "text": "|| streaming"
+      },
+      {
+        "line": 919,
+        "text": "&& !retryPostProp)) {"
+      },
+      {
+        "line": 996,
+        "text": "failedOnce = false;"
+      },
+      {
+        "line": 1028,
+        "text": "failedOnce = false;"
+      },
+      {
+        "line": 1052,
+        "text": "failedOnce = false;"
+      },
+      {
+        "line": 1102,
+        "text": "// failedOnce is used to determine if a request should be retried."
+      },
+      {
+        "line": 1103,
+        "text": "failedOnce = value;"
+      }
+    ]
+  }
+}

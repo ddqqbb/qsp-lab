@@ -1,0 +1,9 @@
+H01	PASS	same-owner-twice;H=1;network=1;platform=1
+H02	PASS	64-non-owner-contenders;wrong-context;permits-burned;H=0;platform=0
+H03	PASS	control-before-H;H=0;budget=1;platform=0
+H04	PASS	H-before-control-before-bytes;gate-released;platform=1;budget=0
+H05	PASS	expired-before-read;H=0;platform=0
+H06	COUNTEREXAMPLE	last-read-valid;paused-until-expired;actual-accept-after-deadline;platform=1
+H07	PASS	H-then-connect-refused;MAY_HAVE_BEEN_SENT;network=1;budget=0;next-H-rejected
+H08	COUNTEREXAMPLE	mutant-unlock-before-H;control-first-but-platform=1
+HANDOFF_SUITE	PASS	8-oracles;2-required-counterexamples;candidate-contract-not-approved

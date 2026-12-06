@@ -1,0 +1,6 @@
+/workspace/qsp-onboarding/java/tools/jdk/bin/javac --release 25 -d /tmp/lab03-build.N6KzSa /workspace/qsp-lab/experiments/lab-03/src/AsyncBoundaryProbe.java /workspace/qsp-lab/experiments/lab-03/src/HandoffProbe.java /workspace/qsp-lab/experiments/lab-03/src/TransportProbe.java 
+timeout --kill-after=2s 35s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -cp /tmp/lab03-build.N6KzSa TransportProbe 
+timeout --kill-after=2s 35s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -Djdk.httpclient.disableRetryConnect=true -cp /tmp/lab03-build.N6KzSa TransportProbe 
+timeout --kill-after=2s 35s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -Djdk.httpclient.disableRetryConnect=true -Djdk.httpclient.redirects.retrylimit=1 -Djdk.httpclient.enableAllMethodRetry=false -cp /tmp/lab03-build.N6KzSa TransportProbe 
+timeout --kill-after=2s 25s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -cp /tmp/lab03-build.N6KzSa HandoffProbe 
+timeout --kill-after=2s 25s /workspace/qsp-onboarding/java/tools/jdk/bin/java -Xmx256m -cp /tmp/lab03-build.N6KzSa AsyncBoundaryProbe 
