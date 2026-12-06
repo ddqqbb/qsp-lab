@@ -1,0 +1,8 @@
+DEPENDENCY	index-build	buys=100;fills-per-buy=30;nodes=39800;edges=63600;reverse-index-edge-references=63600;buckets=24300;history-build-ns=15342910;index-build-ns=101774459;memory-proxy=records-and-references-not-heap-bytes
+DEPENDENCY	typed-closure	PASS;economic-members=92;nodes=92;edges=121;sell-value-members=2;quantity-members=243;unrelated-buys=0
+DEPENDENCY	same-value	PASS;new-evidence-numeric-delta=0;affected-members=92;membership-is-not-changed-value-set
+DEPENDENCY	oracle-comparison	PASS;seeds=24301/9475/327973;cases=192;index-nodes=22145;index-edges=30645;scan-nodes=7641600;scan-edges=12211200;index-query-ns=18259963;full-scan-ns=310206890;warmup=0;build-cost-separate=true
+DEPENDENCY	incomplete	PASS;list-incomplete/order-unproven/missing-predecessor/budget=>PENDING;published-members=0;budget-used=10
+DEPENDENCY	broken-index-build	nodes=39799;edges=63599;elapsed-ns=23943962
+DEPENDENCY	unknown-order	COUNTEREXAMPLE;mathematical-outside-fastpath;share-allocation-unproven;orders=F1-BUY-F2/BUY-F1-F2;final-Q=0;final-C=0;costs=1,7/2,6;F1-principal=1/2;F1-profit=2/1;PF14-new-arrivals-must-not-merge
+DEPENDENCY	scope	PASS;finite-component-DAG-membership-only;immutable-snapshot-index;changed-snapshot=>rebuild-or-prove-maintenance;complete-production-dependencies-not-proven;no-economic-targets-published

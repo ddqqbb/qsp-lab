@@ -1,0 +1,35 @@
+FIXTURE	pf25_quantity_10_to_9	new=[Row[id=pf25_quantity_10_to_9/fill-0, cash=4000/9, econ=4000/9, principal=440, profit=0, realized=-40/9], Row[id=pf25_quantity_10_to_9/fill-1, cash=1000/3, econ=1000/3, principal=330, profit=0, realized=-10/3]]	remainder=Basis[q=2, cash=2000/9, econ=2000/9]
+FIXTURE	pf25_bnb_value_full	new=[Row[id=pf25_bnb_value_full/fill-0, cash=400, econ=402, principal=400, profit=40, realized=184/5], Row[id=pf25_bnb_value_full/fill-1, cash=600, econ=603, principal=600, profit=60, realized=276/5]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	pf25_bnb_value_partial	new=[Row[id=pf25_bnb_value_partial/fill-0, cash=400, econ=402, principal=400, profit=40, realized=184/5]]	remainder=Basis[q=3/500, cash=600, econ=603]
+FIXTURE	pf24_fill_classification_kink	new=[Row[id=pf24_fill_classification_kink/fill-0, cash=520, econ=520, principal=510, profit=0, realized=-10], Row[id=pf24_fill_classification_kink/fill-1, cash=520, econ=520, principal=490, profit=0, realized=-30]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	pf24_no_order_netting	new=[Row[id=pf24_no_order_netting/fill-0, cash=550, econ=550, principal=550, profit=0, realized=0], Row[id=pf24_no_order_netting/fill-1, cash=550, econ=550, principal=450, profit=0, realized=-100]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	pf25_cash_cost_revision	new=[Row[id=pf25_cash_cost_revision/fill-0, cash=1050, econ=1050, principal=1050, profit=50, realized=50]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	thirds_exact_full	new=[Row[id=thirds_exact_full/fill-0, cash=5/9, econ=2/3, principal=1/3, profit=0, realized=-1/3], Row[id=thirds_exact_full/fill-1, cash=5/9, econ=2/3, principal=5/9, profit=1/9, realized=-1/7], Row[id=thirds_exact_full/fill-2, cash=5/9, econ=2/3, principal=1/2, profit=0, realized=-1/6]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	thirds_exact_partial	new=[Row[id=thirds_exact_partial/fill-0, cash=2/3, econ=2/3, principal=1/3, profit=0, realized=-1/3], Row[id=thirds_exact_partial/fill-1, cash=2/3, econ=2/3, principal=1/3, profit=0, realized=-1/3]]	remainder=Basis[q=1, cash=2/3, econ=2/3]
+FIXTURE	zero_cost	new=[Row[id=zero_cost/fill-0, cash=0, econ=1/2, principal=0, profit=0, realized=-1/2], Row[id=zero_cost/fill-1, cash=0, econ=1/2, principal=0, profit=2, realized=1], Row[id=zero_cost/fill-2, cash=0, econ=1, principal=0, profit=0, realized=-1]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	zero_net	new=[Row[id=zero_net/fill-0, cash=33, econ=101/3, principal=0, profit=0, realized=-101/3], Row[id=zero_net/fill-1, cash=33, econ=101/3, principal=0, profit=0, realized=-104/3]]	remainder=Basis[q=1, cash=33, econ=101/3]
+FIXTURE	new_full_old_partial	new=[Row[id=new_full_old_partial/fill-0, cash=400, econ=1204/3, principal=400, profit=50, realized=289/6], Row[id=new_full_old_partial/fill-1, cash=500, econ=1505/3, principal=500, profit=0, realized=-13/6]]	remainder=Basis[q=0, cash=0, econ=0]
+FIXTURE	old_full_new_partial	new=[Row[id=old_full_new_partial/fill-0, cash=400, econ=402, principal=400, profit=50, realized=95/2], Row[id=old_full_new_partial/fill-1, cash=500, econ=1005/2, principal=500, profit=0, realized=-3]]	remainder=Basis[q=1, cash=100, econ=201/2]
+FIXTURE	unchanged_revision	new=[Row[id=unchanged_revision/fill-0, cash=26/7, econ=34/7, principal=26/7, profit=9/7, realized=-4/21], Row[id=unchanged_revision/fill-1, cash=39/7, econ=51/7, principal=39/7, profit=3/7, realized=-41/21]]	remainder=Basis[q=2, cash=26/7, econ=34/7]
+FIXTURE	empty_exit_prefix	new=[]	remainder=Basis[q=9, cash=1000, econ=1005]
+FIXTURE	fractional_quantity	new=[Row[id=fractional_quantity/fill-0, cash=3/14, econ=1/4, principal=1/7, profit=0, realized=-61/308], Row[id=fractional_quantity/fill-1, cash=3/7, econ=1/2, principal=3/7, profit=1/7, realized=1/14], Row[id=fractional_quantity/fill-2, cash=9/14, econ=3/4, principal=9/14, profit=5/14, realized=9/52]]	remainder=Basis[q=2/3, cash=3/7, econ=1/2]
+CROSSCHECK	cases=216	exits=912	cost_delta_cases=67	Python_Fraction=PASS
+PENDING	same_child_changed_consumption	reason=changed actual fill content is not a pure cost correction
+PENDING	same_child_changed_net	reason=changed actual fill content is not a pure cost correction
+PENDING	same_child_changed_sell_value	reason=changed actual fill content is not a pure cost correction
+CONTROL	exitA_consumption=4->5	exitB_cost=300_unchanged	remainder_cash=300->200	predecessor_evidence_still_required=true
+CONTROL	cost=1000->1050	principal=950->975	profit=50->25	asset_delta=0	linear_principal_mutant=+50_WRONG
+CONTROL	N=900->1010	delta(principal,profit,R)=100,10,110	fee10->5_delta=0,5,5	sell_value0->3_R_delta=-3
+PENDING	Qnew_below_actual_consumption	reason=actual deficit/invalid consumption
+PENDING	missing_member_prefix	reason=unproved share domain
+PENDING	unproved_original_allocation	reason=unproved share domain
+PENDING	post_start_inflow_barrier	reason=unproved share domain
+COUNTEREXAMPLE	outside_domain_inflow_after_exit	second_cost=750	unguarded_constant_density=500_WRONG	PF14_new_arrival_is_separate_share
+BENCH_HEADER	method	fills	corrections	arithmetic	divisions	gcds	rows	num_bits	den_bits	raw_bits	median_ms	min_ms	max_ms
+BENCH	sequential_full	3000	12	324012	36000	324024	36000	101	22	122	88.653	88.141	118.209
+BENCH	direct_full	3000	12	216060	24	216072	36000	90	22	96	48.477	42.683	64.285
+BENCH	sequential_econ	3000	12	216012	36000	216024	36000	101	22	122	65.744	60.407	72.601
+BENCH	direct_econ	3000	12	144036	12	144048	36000	90	22	96	35.851	34.171	38.240
+BENCH	econ_delta	3000	12	180084	24	180096	36000	90	22	104	48.668	45.793	56.468
+BOUND	q_units=3001	cost_denominator_bound=300100	canonical_sequential_and_direct=true
+PASS	ClosureLab	assertions=5125	persistent_transaction_tested=false

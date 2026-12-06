@@ -1,0 +1,8 @@
+ALLOC_FIXED	PASS	tie=2,2,1;zero-weight=0;invalid-unit/ordinal/refund-rejected;BNB-values=[3/500, 3/500, 3/1000]
+ALLOC_PROPERTY	PASS	seed=0xA110CA7E;cases=1000;algorithm/permutation-checks=2000
+ALLOC_COUNTEREXAMPLE	DETECTED	weights=1:3:3;units=3->4;before={m0=1, m1=1, m2=1};after={m0=0, m1=2, m2=2};target-delta={m0=-1, m1=1, m2=1};allocate-delta={m0=0, m1=1, m2=0};search-cases=171
+ALLOC_BENCH	case	members	mode	N_digits	trackedSteps	quotaDivisions	remainderComparisons	maxBits	lcmBits	lcmSteps	warmups	samples	medianNs	minNs	maxNs
+ALLOC_BENCH	decimal-weights	1024	RATIONAL	81	28404	1024	8942	295	0	0	2	5	6031210	5582207	8457049
+ALLOC_BENCH	decimal-weights	1024	INTEGER	81	5125	1024	8942	299	27	1024	2	5	2001323	1804012	2757739
+ALLOC_BENCH	coprime-denominators	256	RATIONAL	81	6617	256	1747	10194	0	0	2	5	408589959	403696774	423762092
+ALLOC_BENCH	coprime-denominators	256	INTEGER	81	1285	256	1747	5356	5104	256	2	5	2294827	2233435	3206822

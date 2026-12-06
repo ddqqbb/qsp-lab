@@ -1,0 +1,8 @@
+EVIDENCE	fee-unknown-to-10-to-5-duplicate-ancestor	PASS	cash deltas=+1100,-10,+5,0,0; final=1095
+EVIDENCE	unknown-is-not-zero	PASS	questioned fee keeps -10; proven zero alone refunds +10
+EVIDENCE	out-of-order-and-unproven-successor	PASS	r2 waits for r1; unproved r999999 cannot replace -5
+EVIDENCE	same-identity-conflicting-dependencies	PASS	known/final cleared, applied -10 retained
+EVIDENCE	equal-value-successor-and-stale-dependency	PASS	numeric delta=0, dependency moves a→b, stale plan rejected
+EVIDENCE	closure-budget-missing-race-and-native-independence	PASS	dependent closure unchanged until complete; native -10 independently applied
+EVIDENCE	stable-root-isolation-and-fork	PASS	same naked IDs separated by root; branches unresolved
+EVIDENCE	SUMMARY	PASS	7 scenarios; in-memory only

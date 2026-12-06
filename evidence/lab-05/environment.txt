@@ -1,0 +1,11 @@
+UTC 2026-12-06T11:25:40Z
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+javac 25.0.5.1
+Python 3.12.14
+Linux 6.18.64 x86_64
+JVM flags: -Xms32m -Xmx256m
+Per-probe wall deadline: 60s
+/sys/fs/cgroup/cpu.max=400000 100000
+/sys/fs/cgroup/memory.max=17179869184

@@ -1,0 +1,4 @@
+ClosureLab elapsed_s=3.828 maxrss_kib=311644 exit=0
+AllocationProbe elapsed_s=4.037 maxrss_kib=184088 exit=0
+DependencyProbe elapsed_s=0.571 maxrss_kib=107996 exit=0
+EvidenceProbe elapsed_s=0.115 maxrss_kib=41564 exit=0

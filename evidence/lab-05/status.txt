@@ -1,0 +1,1 @@
+PASS: oracle byte regeneration, Java 25 compile, four probes exit 0.
