@@ -1,0 +1,4 @@
+PASS coverage_cases=203 complete=74 seed=0x6C0A06
+PASS order_cases=149 permitted_orders=772 CYCLE:45,ORDER_UNPROVEN:82,PROVEN:22 seed=0x6E0A06
+NEGATIVE_CONTROLS max_cursor_misses_middle_gap; same_final_1800_0_0_has_4_illegal_orders; locked_is_not_held
+LIMIT synthetic certified C inputs; aggregate-held additive bridge only; no actual capability/source/order proof

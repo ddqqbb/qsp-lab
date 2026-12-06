@@ -1,0 +1,5 @@
+OCCUPATION	normal-known-order	PASS;L=500;R=700;I=300;D=50;O=950;resource-upper-bound=1050;not-capital-permission
+OCCUPATION	accepted-before-H	PASS;RECONCILABLE_OCCUPANCY;external-orders=0;reservation-retained=700
+OCCUPATION	one-original-reservation	PASS;public/run-aliases-no-double-count;covered-debt-excluded;already-reflected-fee-excluded;O=950
+OCCUPATION	unknown-and-stale	PASS;missing-mapping/unsplit-partial-overlap/incomplete-coverage=>UNKNOWN;new-member=>STALE_INPUT;no-zero-or-min-guess
+OCCUPATION	finite-unit-oracle	PASS;seed=24582;cases=200;input-fragments-including-aliases=5457;union-atoms=9286;oracle=enumerated-set-union;exact-BigInteger-arithmetic

@@ -1,0 +1,4 @@
+ORDER_BOUND_FIXED	PASS	commuting=(9,4);minimum=(7,3);equal-final-bad-prefix=-1;flow-anchor/responsibility/edges/identity=>UNKNOWN;exhaustion=>PENDING
+ORDER_BOUND_ORACLE	PASS	seed=0xAC0606;cases=200;safe=115;unsafe=85;prefix-states=69064;permutations=25449;linear-coordinate-updates=1176;total-linear-work=2364
+ORDER_BOUND_BENCH	n=6;linear-work=21;coordinate-updates=12;maxBits=3;oracle-prefix-states=1957;warmups=2;samples=7;linear-medianNs=16905;linear-minNs=15773;linear-maxNs=26690;oracle-medianNs=579004
+ORDER_BOUND_BENCH	n=1000;linear-work=3003;coordinate-updates=2000;maxBits=10;oracle-prefix-states=NOT_RUN;warmups=2;samples=7;linear-medianNs=717538;linear-minNs=323927;linear-maxNs=1438502;oracle-medianNs=NOT_RUN

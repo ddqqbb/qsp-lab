@@ -1,0 +1,1 @@
+PASS: independent fixture regeneration; Java 25 compilation; all six probes exit 0.

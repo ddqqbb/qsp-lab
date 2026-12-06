@@ -1,0 +1,6 @@
+CoverageProbe elapsed_s=0.165 maxrss_kib=45696 exit=0
+BridgeProbe elapsed_s=0.166 maxrss_kib=44544 exit=0
+OccupationProbe elapsed_s=0.166 maxrss_kib=49632 exit=0
+PublicationProbe elapsed_s=0.115 maxrss_kib=43472 exit=0
+ScopeProbe elapsed_s=0.165 maxrss_kib=50392 exit=0
+OrderBoundProbe elapsed_s=0.165 maxrss_kib=66388 exit=0

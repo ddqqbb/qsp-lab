@@ -1,0 +1,24 @@
+COVERAGE	empty_required	missing=[]	nonRangeG=[]	complete=true
+COVERAGE	entire_gap	missing=[Range[lo=0, hi=30]]	nonRangeG=[]	complete=false
+COVERAGE	middle_page_missing	missing=[Range[lo=10, hi=20]]	nonRangeG=[]	complete=false
+COVERAGE	overlap_repairs_middle	missing=[]	nonRangeG=[]	complete=true
+COVERAGE	adjacent_exact	missing=[]	nonRangeG=[]	complete=true
+COVERAGE	one_cell_gap	missing=[Range[lo=19, hi=20]]	nonRangeG=[]	complete=false
+COVERAGE	clipped_overlap_duplicates	missing=[]	nonRangeG=[]	complete=true
+COVERAGE	empty_claims_do_not_cover	missing=[Range[lo=0, hi=1]]	nonRangeG=[]	complete=false
+COVERAGE	only_outside_required	missing=[Range[lo=0, hi=10]]	nonRangeG=[]	complete=false
+COVERAGE	negative_boundaries	missing=[]	nonRangeG=[]	complete=true
+COVERAGE	old_gap_recent_overlap	missing=[Range[lo=0, hi=20]]	nonRangeG=[]	complete=false
+COVERAGE	coverage_revoked_middle	missing=[Range[lo=8, hi=22]]	nonRangeG=[]	complete=false
+COVERAGE	saturated_bucket	missing=[Range[lo=0, hi=1]]	nonRangeG=[SATURATED_BUCKET]	complete=false
+COVERAGE	full_ranges_unknown_members	missing=[]	nonRangeG=[UNKNOWN_MEMBERS]	complete=false
+COVERAGE	full_ranges_unknown_order	missing=[]	nonRangeG=[ORDER]	complete=false
+COVERAGE	full_ranges_unknown_boundary	missing=[]	nonRangeG=[BOUNDARY]	complete=false
+COVERAGE	empty_range_unknown_members	missing=[]	nonRangeG=[UNKNOWN_MEMBERS]	complete=false
+COVERAGE	all_nonrange_reasons	missing=[]	nonRangeG=[BOUNDARY, CAPABILITY, ORDER, UNKNOWN_MEMBERS]	complete=false
+COVERAGE	wrong_partition_0	missing=[Range[lo=10, hi=30]]	nonRangeG=[]	complete=false
+COVERAGE	wrong_partition_1	missing=[Range[lo=10, hi=30]]	nonRangeG=[]	complete=false
+COVERAGE	wrong_partition_2	missing=[Range[lo=10, hi=30]]	nonRangeG=[]	complete=false
+COVERAGE	wrong_partition_3	missing=[Range[lo=10, hi=30]]	nonRangeG=[]	complete=false
+COVERAGE	wrong_partition_4	missing=[Range[lo=10, hi=30]]	nonRangeG=[]	complete=false
+COVERAGE_SUMMARY	PASS	cases=203	complete=74	claims_read=971	sort_comparisons=564	large_range=10^12	large_range_claims=2	C_is_not_N3=true

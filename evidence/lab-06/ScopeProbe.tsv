@@ -1,0 +1,7 @@
+SCOPE	n3:USDT	necessary_leaves=[applied:USDT, balance:USDT, boundary:USDT, coverage:USDT, identity, occupancy:USDT, read]
+SCOPE	cancel:order-A	necessary_leaves=[cancel-authorization, cancel-control, identity, target:order-A, trade]
+SCOPE	buy:run-A	necessary_leaves=[applied:USDT, balance:USDT, boundary:USDT, control:run-A, coverage:USDT, fee:BUY, filters:BUY, funding:run-A, identity, occupancy:USDT, quote:BUY, read, trade]
+SCOPE	account:all	necessary_leaves=[applied:BTC, applied:USDT, balance:BTC, balance:USDT, boundary:BTC, boundary:USDT, coverage:BTC, coverage:USDT, identity, occupancy:BTC, occupancy:USDT, read]
+SCOPE_CONTROL	missing_buy_fee_quote_and_BTC	USDT_scope=current	cancel_dependencies=current	buy=missing	whole_account=missing	no_action_permission=true
+SCOPE_CONTROL	global_counter_overfreeze=detected	new_USDT_member=stale	same_numeric_new_fact=stale	missing_head=unknown	unmapped_impact=restricted	unknown_shared=restricted	budget_exhausted=pending
+SCOPE_SUMMARY	PASS	checks=538	seed=0x6AC07	topology_cases=128	action_queries=512	visited_nodes=8671	visited_edges=8415	production_complete_graph=false

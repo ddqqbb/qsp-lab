@@ -1,0 +1,5 @@
+PUBLICATION	source-to-publication	PASS;native+bridge;P=2000-200=1800-once;ACK-pending;R700-retained;self-heads-exact
+PUBLICATION	bootstrap	PASS;retained-first-registration=>INITIAL_EVIDENCE=>one-baseline=>new-cut;blank/lost-baseline/managed-history-blocked
+PUBLICATION	closure-and-cut	PASS;same-amount-wrong-receipt-blocked;old-ACK-keeps-r2;immutable-content;torn-cut-blocked
+PUBLICATION	publication-recheck	PASS;new-member/related-head/global-unknown-block;BTC-independent;exact-self-only;old-failure-no-overwrite
+PUBLICATION	freshness	PASS;age4999-current/5000-expired;60s/5min-strict;epoch/negative/uncertainty;commit-deadline-history;backwards-commit-blocked

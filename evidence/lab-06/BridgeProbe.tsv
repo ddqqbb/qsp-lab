@@ -1,0 +1,21 @@
+BRIDGE	native-complete	PASS	PROVEN	derived-from-coverage-and-input-proofs
+BRIDGE	bridge-lock-consume-unlock	PASS	PROVEN	derived-from-coverage-and-input-proofs
+BRIDGE	missing-middle-page	PASS	BOUNDARY_UNPROVEN	MISSING_PAGE
+BRIDGE	unproved-alias	PASS	BOUNDARY_UNPROVEN	UNPROVEN_ALIAS
+BRIDGE	content-bound-alias-deduplicated	PASS	PROVEN	derived-from-coverage-and-input-proofs
+BRIDGE	duplicate-conflict	PASS	BOUNDARY_UNPROVEN	DUPLICATE_CONFLICT
+BRIDGE	absolute-fragment-not-delta	PASS	BOUNDARY_UNPROVEN	ORDER_UNPROVEN
+BRIDGE	wrong-boundary	PASS	BOUNDARY_UNPROVEN	WRONG_BOUNDARY
+BRIDGE	equal-final-illegal-prefix	PASS	BOUNDARY_UNPROVEN	ORDER_UNPROVEN
+BRIDGE	local-after-target	PASS	BOUNDARY_UNPROVEN	LOCAL_AFTER_OR_WRONG_BOUNDARY
+BRIDGE	bounded-budget	PASS	BOUNDARY_UNPROVEN	EVENT_BUDGET
+BRIDGE	native-missing-order-member	PASS	BOUNDARY_UNPROVEN	MEMBERS_INCOMPLETE
+BRIDGE	native-wrong-capability-version	PASS	BOUNDARY_UNPROVEN	SNAPSHOT_IDENTITY_OR_CAPABILITY
+BRIDGE	native-historical-boundary-not-current	PASS	BOUNDARY_UNPROVEN	WRONG_TARGET_BOUNDARY
+BRIDGE	native-wrong-account	PASS	BOUNDARY_UNPROVEN	SNAPSHOT_IDENTITY_OR_CAPABILITY
+BRIDGE	truncated-middle-page	PASS	BOUNDARY_UNPROVEN	TRUNCATED_PAGE
+BRIDGE	coverage-gap-with-all-events-present	PASS	BOUNDARY_UNPROVEN	MISSING_PAGE
+BRIDGE	retained-anchor-event-unproved-revision-change	PASS	BOUNDARY_UNPROVEN	ANCHOR_EVENT_REVISION_CHANGED
+BRIDGE	retained-anchor-event-same-revision	PASS	PROVEN	derived-from-coverage-and-input-proofs
+BRIDGE	independent-order-oracle	PASS	rows=149
+BRIDGE	directed-summary	PASS	checks=19
