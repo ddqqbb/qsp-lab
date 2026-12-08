@@ -1,0 +1,11 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+PASS exact FIXED boundary; TRAILING activation, peak evidence and amount/rate drawdown
+PASS lowest stop plan98.10, retained trigger through rebound, static failure without price alteration
+PASS STOP priority preserves H35→48.95 and selects one original stop EXIT
+PASS unresolved original sell freezes H; takeover preserves one exact original responsibility
+PASS partial responsibility freezes stage; proven settlement starts inactive stage without same-round H seed
+PASS observation/action gates independent; strict REAL freshness, exact owner identity and exception boundary
+LAB-13 pure calculation checks: 6 business groups passed
+Scope: synthetic fixed inputs and proposed state only; no database, submission or real Portfolio solver.
