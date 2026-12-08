@@ -1,0 +1,35 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+2a32a9dcbc42d67a50ad3a0de5efd102c8d2be46720045f2cbd6689f160ab7c7  /workspace/qsp-onboarding/java/m2/org/postgresql/postgresql/42.7.8/postgresql-42.7.8.jar
+waiting for server to start.... done
+server started
+OBSERVED publicUSDT=1700 otherUSDT=300 publicBNB=4 fixedBuy=300 unknownFixed=NULL legacy=3
+PASS atomic handover preserves original objects and explicit unknowns
+OBSERVED E=1200 NAV=6/5 peak=3/2 maximumDrawdown=1/5 valuation=220 unrealized=40
+PASS complete local economic example freezes before handover
+PASS rollback at after_portfolio has no externally visible partial end
+PASS rollback at after_legacy has no externally visible partial end
+PASS rollback at before_commit has no externally visible partial end
+PASS original result survives retries, later owner, and missing snapshot detail
+OBSERVED lateTargets=-200,-220 deltas=0,-20 publicUSDT=1680 fixedBuy=300 frozen=unchanged
+PASS late root uses current public owner and preserved applied base
+NEGATIVE_CONTROL caught expectedPublicUSDT=1700 observed=1500 after applied-base reset; rolled back
+PASS negative control: discarding the applied base repeats an old deduction
+PASS unproved local precondition blocks end: UPDATE a_head SET local_complete=false
+PASS unproved local precondition blocks end: UPDATE s_runtime SET closure_evidence=NULL
+PASS changed full confirmation basis requires another preview
+PASS changed full confirmation basis requires another preview
+PASS changed full confirmation basis requires another preview
+PASS legal dynamic price changes preserve confirmed completeness
+PASS price expiry changes known to unknown and requires confirmation
+PASS proved zero quantity does not depend on irrelevant price expiry
+PASS confirmed missing price is represented as unknown
+PASS not-started has no invented duration or performance
+PASS backward cutoff cannot fabricate elapsed time
+RESULT PASS; 19 bounded scenario groups; no network trading client; injected failures are ordinary rollback, not COMMIT-unknown proof
+waiting for server to shut down.... done
+server stopped
+cleaned /workspace/qsp-onboarding/postgres/runs/pg.zJ4WJmnZ
+LAB11_EXIT=0
