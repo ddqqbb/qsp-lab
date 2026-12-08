@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "baseline_and_exact_identity_replay",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_BEFORE:ACCEPT:SEED",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:ACCEPT:SEED",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_BEFORE:MERGE:A",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:MERGE:A",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:ECON:A",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:ACK:A",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_BEFORE:ROUND",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:ROUND",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_BEFORE:ACCEPT:C",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:ACCEPT:C",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_BEFORE:CHECKPOINT:16",
+      "status": "PASS"
+    },
+    {
+      "case": "process_failure_AFTER:CHECKPOINT:16",
+      "status": "PASS"
+    },
+    {
+      "case": "pg_zero_without_fake_fill_gtc_continuity_and_unresolved_position",
+      "status": "PASS"
+    },
+    {
+      "case": "fixed_round_budget_counterfactual_current_state_is_not_eligibility",
+      "status": "PASS"
+    },
+    {
+      "case": "applied_receipts_allow_round_while_ack_late",
+      "status": "PASS"
+    },
+    {
+      "case": "three_jvm_random_batches_stable_business_trace",
+      "status": "PASS",
+      "seed": 909,
+      "actual_lock_waiters": 1
+    },
+    {
+      "case": "protocol_drop-request",
+      "status": "PASS"
+    },
+    {
+      "case": "protocol_drop-response",
+      "status": "PASS"
+    },
+    {
+      "case": "scalar_cursor_counterexample_detected",
+      "status": "PASS"
+    },
+    {
+      "case": "durable_shadow_fence_new_epoch_replay_and_future_old_order",
+      "status": "PASS"
+    },
+    {
+      "case": "late_worker_without_recheck_counterexample_detected",
+      "status": "PASS"
+    },
+    {
+      "case": "normal_postgresql_restart_preserves_original_receipts_and_fence",
+      "status": "PASS"
+    },
+    {
+      "case": "original_ack_recovery_after_history_cutoff",
+      "status": "PASS"
+    }
+  ],
+  "scope": "synthetic kernel + native PG reduced owner seams",
+  "not_verified": [
+    "production Market publication/capture",
+    "complete Portfolio/Strategy",
+    "power failure/failover",
+    "production control permission/clock proof",
+    "full P04 lifecycle"
+  ]
+}

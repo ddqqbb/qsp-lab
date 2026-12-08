@@ -1,0 +1,2 @@
+INPUT|16000000|100|synthetic CLOSED coverage+trade body v1
+INPUT|17000000|99|synthetic CLOSED coverage+trade body v1

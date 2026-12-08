@@ -1,0 +1,9 @@
+{
+  "experiments/lab-09/Kernel.java": "aa871319388f50c95e40ed063e77b9d74b8225a5fcd545984cf43252d476cf6d",
+  "experiments/lab-09/KernelTest.java": "2b80abfedf72b84c20b80baad5e67d3a14dd0d4db4f327d797b910e501a24f85",
+  "experiments/lab-09/PgLab.java": "d841362a143faa7348f202a616c8ce1769515c5897b3e51b124a4714e8a4f3e7",
+  "experiments/lab-09/commit_proxy.py": "0397442de7273e5988c622a19dcc9cbf2e78f27827b0d1b67b79c2a5f89e9386",
+  "experiments/lab-09/run.sh": "c564211e25bc307668902f4f912a46657b9b5639717c2c9b45f6efe7c65e9853",
+  "experiments/lab-09/verify.py": "c186da189cbb3070afa88b518ce99698e385d98b4cf071b2690a76e13ca64f13",
+  "fixtures/lab-09/backtest.expected": "125df167279cb65278f8b109128c054868ab4bd2f7509f01b275e397032c086b"
+}

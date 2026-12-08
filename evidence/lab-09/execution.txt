@@ -1,0 +1,932 @@
+$ PgLab schema
+SCHEMA_CREATED
+exit=0
+
+$ PgLab seed baseline-5b200aeb809d
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume baseline-5b200aeb809d
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot baseline-5b200aeb809d
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab inputs baseline-5b200aeb809d
+INPUT|16000000|100|synthetic CLOSED coverage+trade body v1
+INPUT|17000000|99|synthetic CLOSED coverage+trade body v1
+exit=0
+
+$ PgLab ids baseline-5b200aeb809d
+ID|A|c02e5e54-fc58-4b72-8e55-573cd0c74cb8
+ID|B|67fcfd2f-5d71-4205-89ba-7d5df6bac26d
+ID|C|9458e77a-a4ad-41df-9e96-a3373d0463ad
+exit=0
+
+$ PgLab resume baseline-5b200aeb809d
+exit=0
+
+$ PgLab ids baseline-5b200aeb809d
+ID|A|c02e5e54-fc58-4b72-8e55-573cd0c74cb8
+ID|B|67fcfd2f-5d71-4205-89ba-7d5df6bac26d
+ID|C|9458e77a-a4ad-41df-9e96-a3373d0463ad
+exit=0
+
+$ PgLab snapshot baseline-5b200aeb809d
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab seed crash-9530c4392c0b BACKTEST BEFORE:ACCEPT:SEED
+INJECTION_HIT BEFORE:ACCEPT:SEED process_halt=70
+exit=70
+
+$ PgLab snapshot crash-9530c4392c0b
+readback_rows=2; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-9530c4392c0b
+exit=0
+
+$ PgLab seed crash-9530c4392c0b
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-9530c4392c0b
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-9530c4392c0b
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-9530c4392c0b
+ID|A|19b2560d-cc1f-455a-870a-c197e242f430
+ID|B|f917f857-9de9-4cef-9eff-54de5f4d5739
+ID|C|f095f111-6f3c-4e9f-a977-6cc826e157f4
+exit=0
+
+$ PgLab seed crash-9fc8278fbbd5 BACKTEST AFTER:ACCEPT:SEED
+COMMITTED ACCEPT:SEED
+INJECTION_HIT AFTER:ACCEPT:SEED process_halt=70
+exit=70
+
+$ PgLab snapshot crash-9fc8278fbbd5
+readback_rows=8; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-9fc8278fbbd5
+ID|A|87e91f5d-5d2d-4b0b-9fc0-e812af8d8fa3
+ID|B|a5177d07-4fa1-467f-9f7c-d2a39566fdf0
+exit=0
+
+$ PgLab resume crash-9fc8278fbbd5
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-9fc8278fbbd5
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-9fc8278fbbd5
+ID|A|87e91f5d-5d2d-4b0b-9fc0-e812af8d8fa3
+ID|B|a5177d07-4fa1-467f-9f7c-d2a39566fdf0
+ID|C|f653e240-1f06-4d25-8de0-f7bf35aef327
+exit=0
+
+$ PgLab seed crash-3b5b20f300a4
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-3b5b20f300a4 BEFORE:MERGE:A
+FIXED_INPUT_READ target=16000000
+INJECTION_HIT BEFORE:MERGE:A process_halt=70
+exit=70
+
+$ PgLab snapshot crash-3b5b20f300a4
+readback_rows=8; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-3b5b20f300a4
+ID|A|6227895f-5abb-4218-bd1e-d6537998cc29
+ID|B|32362b2a-a34e-4ad3-9ace-aa83e62856d8
+exit=0
+
+$ PgLab resume crash-3b5b20f300a4
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-3b5b20f300a4
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-3b5b20f300a4
+ID|A|6227895f-5abb-4218-bd1e-d6537998cc29
+ID|B|32362b2a-a34e-4ad3-9ace-aa83e62856d8
+ID|C|43b09fef-cf88-42d9-9c25-def1ad41fb5a
+exit=0
+
+$ PgLab seed crash-0050f1048380
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-0050f1048380 AFTER:MERGE:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+INJECTION_HIT AFTER:MERGE:A process_halt=70
+exit=70
+
+$ PgLab snapshot crash-0050f1048380
+readback_rows=11; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-0050f1048380
+ID|A|c57037ae-b833-48c9-9891-9b3c925b2af7
+ID|B|ccdd8352-07a8-40a4-874d-3a559237f7fe
+exit=0
+
+$ PgLab resume crash-0050f1048380
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-0050f1048380
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-0050f1048380
+ID|A|c57037ae-b833-48c9-9891-9b3c925b2af7
+ID|B|ccdd8352-07a8-40a4-874d-3a559237f7fe
+ID|C|ecdb27ce-309e-4d91-938e-0b39ad07f513
+exit=0
+
+$ PgLab seed crash-df9caed9b376
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-df9caed9b376 AFTER:ECON:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+INJECTION_HIT AFTER:ECON:A process_halt=70
+exit=70
+
+$ PgLab snapshot crash-df9caed9b376
+readback_rows=12; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-df9caed9b376
+ID|A|1d189379-dbd8-4d6d-88ec-7661ee5336d4
+ID|B|5f6f3eb4-eb92-418a-8505-7438d73924d1
+exit=0
+
+$ PgLab resume crash-df9caed9b376
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-df9caed9b376
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-df9caed9b376
+ID|A|1d189379-dbd8-4d6d-88ec-7661ee5336d4
+ID|B|5f6f3eb4-eb92-418a-8505-7438d73924d1
+ID|C|36039fa1-b817-4464-b99a-cc3f4cd14447
+exit=0
+
+$ PgLab seed crash-9937130ddc9e
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-9937130ddc9e AFTER:ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+INJECTION_HIT AFTER:ACK:A process_halt=70
+exit=70
+
+$ PgLab snapshot crash-9937130ddc9e
+readback_rows=12; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-9937130ddc9e
+ID|A|23b22b41-9f55-41bb-b8eb-7b7e7cd65343
+ID|B|64fba44c-6f9f-41b9-a958-c6f2725ca1b1
+exit=0
+
+$ PgLab resume crash-9937130ddc9e
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-9937130ddc9e
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-9937130ddc9e
+ID|A|23b22b41-9f55-41bb-b8eb-7b7e7cd65343
+ID|B|64fba44c-6f9f-41b9-a958-c6f2725ca1b1
+ID|C|04f62e02-38d8-4861-aa89-54f4cac2ad04
+exit=0
+
+$ PgLab seed crash-ba4375d904da
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-ba4375d904da BEFORE:ROUND
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+INJECTION_HIT BEFORE:ROUND process_halt=70
+exit=70
+
+$ PgLab snapshot crash-ba4375d904da
+readback_rows=16; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-ba4375d904da
+ID|A|cff36a2a-3f0e-4372-acf7-0ee243c6cc41
+ID|B|703c0607-813e-48fe-9fbf-1510a939c4c0
+exit=0
+
+$ PgLab resume crash-ba4375d904da
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-ba4375d904da
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-ba4375d904da
+ID|A|cff36a2a-3f0e-4372-acf7-0ee243c6cc41
+ID|B|703c0607-813e-48fe-9fbf-1510a939c4c0
+ID|C|6f1a0caf-74c5-48e1-9144-68f393573be3
+exit=0
+
+$ PgLab seed crash-d46663817023
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-d46663817023 AFTER:ROUND
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+INJECTION_HIT AFTER:ROUND process_halt=70
+exit=70
+
+$ PgLab snapshot crash-d46663817023
+readback_rows=17; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-d46663817023
+ID|A|e905377c-98c3-480a-a970-966235287526
+ID|B|282a24d5-23d4-4045-ac1a-68834eb4bdaa
+exit=0
+
+$ PgLab resume crash-d46663817023
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-d46663817023
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-d46663817023
+ID|A|e905377c-98c3-480a-a970-966235287526
+ID|B|282a24d5-23d4-4045-ac1a-68834eb4bdaa
+ID|C|2975dc46-c171-4b22-9627-9b2b792ec696
+exit=0
+
+$ PgLab seed crash-419239a17220
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-419239a17220 BEFORE:ACCEPT:C
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+INJECTION_HIT BEFORE:ACCEPT:C process_halt=70
+exit=70
+
+$ PgLab snapshot crash-419239a17220
+readback_rows=17; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-419239a17220
+ID|A|bc8a9df8-6dd7-4d73-8515-64b5023ad45d
+ID|B|ee8d0a31-25ba-42da-ae72-06b0087ab714
+exit=0
+
+$ PgLab resume crash-419239a17220
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-419239a17220
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-419239a17220
+ID|A|bc8a9df8-6dd7-4d73-8515-64b5023ad45d
+ID|B|ee8d0a31-25ba-42da-ae72-06b0087ab714
+ID|C|bc93427e-86b3-44bb-aefe-9696ffb27c32
+exit=0
+
+$ PgLab seed crash-d20a8e1bc804
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-d20a8e1bc804 AFTER:ACCEPT:C
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+INJECTION_HIT AFTER:ACCEPT:C process_halt=70
+exit=70
+
+$ PgLab snapshot crash-d20a8e1bc804
+readback_rows=19; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-d20a8e1bc804
+ID|A|e765e91f-1230-4805-a82c-2105ccf6ff53
+ID|B|0eed351d-dd0b-4f6b-bd3d-f52c450f061e
+ID|C|5e76d22c-761b-4e03-bae4-a4b2dfea0827
+exit=0
+
+$ PgLab resume crash-d20a8e1bc804
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-d20a8e1bc804
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-d20a8e1bc804
+ID|A|e765e91f-1230-4805-a82c-2105ccf6ff53
+ID|B|0eed351d-dd0b-4f6b-bd3d-f52c450f061e
+ID|C|5e76d22c-761b-4e03-bae4-a4b2dfea0827
+exit=0
+
+$ PgLab seed crash-043fcb586b3d
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-043fcb586b3d BEFORE:CHECKPOINT:16
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+INJECTION_HIT BEFORE:CHECKPOINT:16 process_halt=70
+exit=70
+
+$ PgLab snapshot crash-043fcb586b3d
+readback_rows=19; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-043fcb586b3d
+ID|A|fa59d21e-c8e8-4d1e-9a36-82436fcb4a98
+ID|B|b9789253-d7aa-4862-9457-587b8767e90a
+ID|C|bd0c48dd-5323-4982-823a-f296182ab228
+exit=0
+
+$ PgLab resume crash-043fcb586b3d
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-043fcb586b3d
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-043fcb586b3d
+ID|A|fa59d21e-c8e8-4d1e-9a36-82436fcb4a98
+ID|B|b9789253-d7aa-4862-9457-587b8767e90a
+ID|C|bd0c48dd-5323-4982-823a-f296182ab228
+exit=0
+
+$ PgLab seed crash-6228860f90be
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume crash-6228860f90be AFTER:CHECKPOINT:16
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+INJECTION_HIT AFTER:CHECKPOINT:16 process_halt=70
+exit=70
+
+$ PgLab snapshot crash-6228860f90be
+readback_rows=19; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-6228860f90be
+ID|A|f2015624-c2b6-4ce7-957e-4b66001f2ebb
+ID|B|3017c6ce-81a5-46f2-9047-d86e6361271b
+ID|C|0e79cd88-e900-4b5a-bc17-a1677935b355
+exit=0
+
+$ PgLab resume crash-6228860f90be
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot crash-6228860f90be
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids crash-6228860f90be
+ID|A|f2015624-c2b6-4ce7-957e-4b66001f2ebb
+ID|B|3017c6ce-81a5-46f2-9047-d86e6361271b
+ID|C|0e79cd88-e900-4b5a-bc17-a1677935b355
+exit=0
+
+$ PgLab seed ioc-zero-7acf6545c67e NO_MATCH
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume ioc-zero-7acf6545c67e AFTER:ECON:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+INJECTION_HIT AFTER:ECON:A process_halt=70
+exit=70
+
+$ PgLab snapshot ioc-zero-7acf6545c67e
+readback_rows=11; readable states in case evidence
+exit=0
+
+$ PgLab seed gtc-wait-fa533ab84f53 GTC_WAIT
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume gtc-wait-fa533ab84f53
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:B
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot gtc-wait-fa533ab84f53
+readback_rows=21; readable states in case evidence
+exit=0
+
+$ PgLab seed unresolved-3c287fb02e2b MISSING
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab try-step unresolved-3c287fb02e2b
+FIXED_INPUT_READ target=16000000
+BLOCKED unresolved target: Decision[outcome=UNKNOWN, reason=MISSING_COMPLETION_OR_COVERAGE_PROOF, fill=null]
+exit=0
+
+$ PgLab snapshot unresolved-3c287fb02e2b
+readback_rows=8; readable states in case evidence
+exit=0
+
+$ PgLab future-read unresolved-3c287fb02e2b
+FUTURE_READ_REJECTED_BEFORE_SOURCE_QUERY
+exit=0
+
+$ PgLab seed round-budget-b99bf511c6bb
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume round-budget-b99bf511c6bb AFTER:ROUND
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+INJECTION_HIT AFTER:ROUND process_halt=70
+exit=70
+
+$ PgLab budget-probe round-budget-b99bf511c6bb
+ROUND_BUDGET fixed=1082.7 counterfactual_current=1582.7 B=1200 fixed_allows=false mutant_current_allows=true rolled_back=true
+exit=0
+
+$ PgLab snapshot round-budget-b99bf511c6bb
+readback_rows=17; readable states in case evidence
+exit=0
+
+$ PgLab seed ack-late-cd895684246a
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab resume ack-late-cd895684246a  false
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot ack-late-cd895684246a
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab seed contention-47ad69e4e468
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab lock-count
+1
+exit=0
+
+ACTUAL_LOCK_WAIT count=1
+HOLDER_RELEASED
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+
+COMMITTED ACK:A
+COMMITTED ECON:B
+
+COMMITTED ECON:A
+
+COMMITTED CHECKPOINT:16
+
+COMMITTED ACK:B
+COMMITTED ROUND
+
+COMMITTED ACCEPT:C
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+
+COMMITTED ACK:C
+
+
+COMMITTED CHECKPOINT:17
+
+
+
+
+
+
+
+$ PgLab resume contention-47ad69e4e468
+exit=0
+
+$ PgLab snapshot contention-47ad69e4e468
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab ids contention-47ad69e4e468
+ID|A|66eb0f4d-0c1c-4479-93ef-3d67778a2a3a
+ID|B|9052c94a-424c-4ecc-8d8b-c59e696f9390
+ID|C|44080f01-8f55-4833-9c4d-1b505973bd75
+exit=0
+
+$ PgLab seed drop-request-c8b6dc208e93
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab unknown drop-request-c8b6dc208e93 jdbc:postgresql://127.0.0.1:58947/lab09
+FIXED_INPUT_READ target=16000000
+CALLER_COMMIT_UNKNOWN SQLSTATE=08006
+exit=0
+
+$ PgLab snapshot drop-request-c8b6dc208e93
+readback_rows=8; readable states in case evidence
+exit=0
+
+$ PgLab resume drop-request-c8b6dc208e93
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:A
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot drop-request-c8b6dc208e93
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab seed drop-response-238521f39969
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab unknown drop-response-238521f39969 jdbc:postgresql://127.0.0.1:41453/lab09
+FIXED_INPUT_READ target=16000000
+CALLER_COMMIT_UNKNOWN SQLSTATE=08006
+exit=0
+
+$ PgLab snapshot drop-response-238521f39969
+readback_rows=11; readable states in case evidence
+exit=0
+
+$ PgLab resume drop-response-238521f39969
+COMMITTED ECON:A
+COMMITTED ACK:A
+FIXED_INPUT_READ target=16000000
+COMMITTED MERGE:B
+COMMITTED ECON:B
+COMMITTED ACK:B
+COMMITTED ROUND
+COMMITTED ACCEPT:C
+COMMITTED CHECKPOINT:16
+FIXED_INPUT_READ target=17000000
+COMMITTED MERGE:C
+COMMITTED ECON:C
+COMMITTED ACK:C
+COMMITTED CHECKPOINT:17
+exit=0
+
+$ PgLab snapshot drop-response-238521f39969
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab seed bad-cursor-f40846e3176d
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab bad-cursor bad-cursor-f40846e3176d
+COMMITTED BROKEN_CURSOR_AHEAD
+exit=0
+
+$ PgLab resume bad-cursor-f40846e3176d
+exit=0
+
+$ PgLab snapshot bad-cursor-f40846e3176d
+readback_rows=8; readable states in case evidence
+exit=0
+
+$ PgLab seed shadow-good-9eb87a175411 SHADOW
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab close shadow-good-9eb87a175411
+COMMITTED SHADOW_FENCE
+exit=0
+
+prepared_epoch=1 prepared_result=FILLED
+LATE_REJECTED STALE_EXECUTOR
+
+$ PgLab snapshot shadow-good-9eb87a175411
+readback_rows=6; readable states in case evidence
+exit=0
+
+$ PgLab retry-closed shadow-good-9eb87a175411
+REPLAY_REJECTED CLOSED_PAST new_epoch=2
+exit=0
+
+$ PgLab future shadow-good-9eb87a175411
+COMMITTED SHADOW_GAP
+FIXED_INPUT_READ target=17000000
+COMMITTED SHADOW_FUTURE
+COMMITTED SHADOW_ECON
+exit=0
+
+$ PgLab snapshot shadow-good-9eb87a175411
+readback_rows=11; readable states in case evidence
+exit=0
+
+$ PgLab seed shadow-bad-1fd38bb3ebfd SHADOW
+COMMITTED ACCEPT:SEED
+exit=0
+
+$ PgLab close shadow-bad-1fd38bb3ebfd
+COMMITTED SHADOW_FENCE
+exit=0
+
+prepared_epoch=1 prepared_result=FILLED
+FIXED_INPUT_READ target=16000000
+COMMITTED LATE_MERGE
+
+$ PgLab snapshot shadow-bad-1fd38bb3ebfd
+readback_rows=9; readable states in case evidence
+exit=0
+
+$ PgLab snapshot baseline-5b200aeb809d
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab snapshot ack-late-cd895684246a
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab snapshot shadow-good-9eb87a175411
+readback_rows=11; readable states in case evidence
+exit=0
+
+$ PgLab resume baseline-5b200aeb809d
+exit=0
+
+$ PgLab snapshot baseline-5b200aeb809d
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab resume ack-late-cd895684246a
+COMMITTED ACK:A
+COMMITTED ACK:B
+COMMITTED ACK:C
+exit=0
+
+$ PgLab snapshot ack-late-cd895684246a
+readback_rows=23; readable states in case evidence
+exit=0
+
+$ PgLab snapshot ack-late-cd895684246a
+readback_rows=23; readable states in case evidence
+exit=0

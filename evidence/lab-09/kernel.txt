@@ -1,0 +1,41 @@
+KERNEL first-target boundary fixtures and overflow PASS
+KERNEL buy-equality => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL buy-favorable-proxy => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL buy-unfavorable => PRICE_NOT_MATCHED/ORIGINAL_LIMIT_CLOSE_PROXY
+KERNEL sell-equality => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL sell-unfavorable => PRICE_NOT_MATCHED/ORIGINAL_LIMIT_CLOSE_PROXY
+KERNEL net-base-zero-protected => UNKNOWN/FIXED_FEE_PROTECTION
+KERNEL exact fees BUY=.007/net=.116 SELL=.62/net=11.68 PASS
+KERNEL zero-trade-no-close => NO_TRADE/PROVEN_ZERO_TRADE_WITHOUT_PRICE_REQUIREMENT
+KERNEL carried-close-not-execution => NO_TRADE/PROVEN_ZERO_TRADE_WITHOUT_PRICE_REQUIREMENT
+KERNEL zero-count-conflicts-new-trade-kind => UNKNOWN/ZERO_COUNT_WITH_NEW_TRADE_PRICE_KIND
+KERNEL missing-row-not-zero => UNKNOWN/MISSING_COMPLETION_OR_COVERAGE_PROOF
+KERNEL missing-coverage-not-zero => UNKNOWN/MISSING_COMPLETION_OR_COVERAGE_PROOF
+KERNEL single-zero-not-zero-trade => UNKNOWN/NO_VALID_NEW_TRADE_PRICE
+KERNEL forming-not-final => WAIT/SOURCE_STILL_FORMING
+KERNEL future-second-no-lookahead => WAIT/NOT_LEGALLY_COMPLETE_YET
+KERNEL before-non-grid-start => UNKNOWN/BEFORE_ALLOWED_INPUT
+KERNEL machine-clock-not-history-clock => UNKNOWN/HISTORICAL_BUSINESS_BOUNDARY
+KERNEL IOC-never-moves => NOT_APPLICABLE/ORIGINAL_TARGET_IMMUTABLE
+KERNEL GTC-unproven-earlier-second => UNKNOWN/UNPROVEN_NECESSARY_PREDECESSOR
+KERNEL GTC-proven-earlier-zero => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL whole-order-fill-terminal-not-new-target => NOT_APPLICABLE/ORIGINAL_TERMINAL_RESULT
+KERNEL live-accepted-and-processed => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL late-after-actual-F => RESTRICTED/RELIABLY_CLOSED_PAST:actual-fixed-input-F
+KERNEL received-before-F-accepted-after-F => RESTRICTED/RELIABLY_CLOSED_PAST:actual-fixed-input-F
+KERNEL acceptedSeq-outside-capture => WAIT/NOT_KNOWN_AT_ACTUAL_CAPTURE
+KERNEL epoch-mismatch-no-wallclock-proof => UNKNOWN/LIVE_PUBLICATION_ORDER_UNPROVEN
+KERNEL received-alone-insufficient => UNKNOWN/LIVE_PUBLICATION_ORDER_UNPROVEN
+KERNEL failed-computation-does-not-reopen-F => RESTRICTED/RELIABLY_CLOSED_PAST:actual-fixed-input-F
+KERNEL F-before-end-does-not-close-future => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL paused-no-invented-F => FILLED/ORIGINAL_LIMIT_FULL_FILL
+KERNEL restart-does-not-prove-old-order => UNKNOWN/OLD_ORDER_QUALIFICATION
+KERNEL control precedence: same/legal=observe-first; unproven=UNKNOWN; cancel-first=no-fill PASS
+MUTANT millisecond-truncation wrong=16000000 oracle=17000000 REJECTED
+MUTANT missing-row-is-zero wrong=NO_TRADE oracle=UNKNOWN REJECTED
+MUTANT received-only-live wrong=FILLED oracle=RESTRICTED REJECTED
+MUTANT unknown-boundary-is-tie wrong=OBSERVATION_THEN_CONTROL oracle=UNKNOWN REJECTED
+MUTANT improve-fill-price-with-close wrong=99 oracle=100 REJECTED
+MUTANT truncate-fee wrong=0.006 oracle=0.007 REJECTED
+MUTANT max-cursor-proves-GTC-prefix wrong=FILLED oracle=UNKNOWN REJECTED
+KERNEL PASS assertions=74 scope=pure-algorithm/synthetic-owner-evidence

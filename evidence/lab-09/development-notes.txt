@@ -1,0 +1,28 @@
+Development observations retained; these are not formal design defects or final passing evidence.
+
+1. Initial JDBC smoke run failed with "No value specified for parameter 14".
+   The reduced orders INSERT had 14 placeholders for 13 columns; observation INSERT
+   had the same off-by-one placeholder mistake. Both bindings were corrected before
+   the first complete persistence suite. No partial seed transaction committed.
+
+2. Intermediate expanded suite exited 1 at:
+   wait_file(ready); assert 'prepared_result=FILLED' in ready.read_text()
+   Files.writeString exposed the marker pathname before its content was complete.
+   The actual prepared decision was already FILLED, but the harness could read an
+   empty readiness file. Fix: write a unique temporary marker then ATOMIC_MOVE;
+   runner finally also stops only its own recorded child Popen processes.
+   Original intermediate run used /tmp/lab09-pg.mDRE7ZeR and stopped its owned PG.
+   Final suite exercised both good and intentionally broken late workers successfully.
+
+3. Independent code review found the original step() returned at history cutoff
+   before scanning deferred ACKs. The original ACK-late test preserved the pending
+   transportation responsibility but did not attempt post-cutoff recovery.
+   Fix: scan original pending economics/ACK first, then stop historical advancement.
+   Final suite restarts the owned PG and recovers ACKs after cursor=18, comparing the
+   entire business snapshot to the independent oracle; economic values do not change.
+
+Final executed command:
+  python3 experiments/lab-09/verify.py --out /tmp/lab09-delivery-evidence
+Observed command exit code: 0.
+Final run: /tmp/lab09-pg.dnWfUQuX; all native PG processes for this run were normally stopped.
+Source hashes: source-sha256.json. Per-case final status: summary.json.

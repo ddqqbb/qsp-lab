@@ -1,0 +1,128 @@
+[
+  {
+    "mode": "drop-request",
+    "caller": "FIXED_INPUT_READ target=16000000\nCALLER_COMMIT_UNKNOWN SQLSTATE=08006",
+    "protocol": {
+      "commit_command_complete_seen": false,
+      "commit_forwarded": false,
+      "commit_seen": true,
+      "commit_success_response_forwarded": false,
+      "errors": [],
+      "events": [
+        {
+          "event": "listening",
+          "monotonic_ns": 1057858624597
+        },
+        {
+          "event": "startup_forwarded",
+          "monotonic_ns": 1057998091806
+        },
+        {
+          "event": "frontend_COMMIT_observed",
+          "monotonic_ns": 1058985078864
+        },
+        {
+          "event": "COMMIT_request_not_forwarded",
+          "monotonic_ns": 1058985766151
+        },
+        {
+          "event": "proxy_finished",
+          "monotonic_ns": 1058988054466
+        }
+      ],
+      "injection_hit": true,
+      "message_tags": {
+        "backend": {
+          "C": 19,
+          "D": 8,
+          "K": 1,
+          "R": 4,
+          "S": 15,
+          "T": 10,
+          "Z": 20
+        },
+        "frontend": {
+          "Q": 20,
+          "p": 2
+        }
+      },
+      "mode": "drop-request",
+      "proxy_pid": 18293,
+      "startup_forwarded": true,
+      "target": {
+        "host": "127.0.0.1",
+        "port": 48065
+      }
+    },
+    "independent_pg": "HEAD|BACKTEST|1|16|0|NONE|t\nCAP|1000|1|80|2\nORDER|A|round/000000/subject/A|BUY|IOC|15520000|16000000|16000000|0.123|100|13|OPEN\nORDER|B|round/000000/subject/B|SELL|GTC|15520000|16000000|16000000|1|100|1|OPEN\nSHARE|A|0|0|-\nSHARE|B|1|80|1000000\nIDENTITY|2|2|2\nCONTENT|2\n"
+  },
+  {
+    "mode": "drop-response",
+    "caller": "FIXED_INPUT_READ target=16000000\nCALLER_COMMIT_UNKNOWN SQLSTATE=08006",
+    "protocol": {
+      "commit_command_complete_seen": true,
+      "commit_forwarded": true,
+      "commit_seen": true,
+      "commit_success_response_forwarded": false,
+      "errors": [],
+      "events": [
+        {
+          "event": "listening",
+          "monotonic_ns": 1060468564692
+        },
+        {
+          "event": "startup_forwarded",
+          "monotonic_ns": 1060624995263
+        },
+        {
+          "event": "frontend_COMMIT_observed",
+          "monotonic_ns": 1061650978282
+        },
+        {
+          "event": "COMMIT_request_forwarding",
+          "monotonic_ns": 1061651663757
+        },
+        {
+          "event": "COMMIT_request_sent",
+          "monotonic_ns": 1061652195566
+        },
+        {
+          "event": "backend_COMMIT_CommandComplete_observed",
+          "monotonic_ns": 1061653327313
+        },
+        {
+          "event": "COMMIT_success_response_discarded",
+          "monotonic_ns": 1061653699299
+        },
+        {
+          "event": "proxy_finished",
+          "monotonic_ns": 1061654205104
+        }
+      ],
+      "injection_hit": true,
+      "message_tags": {
+        "backend": {
+          "C": 20,
+          "D": 8,
+          "K": 1,
+          "R": 4,
+          "S": 15,
+          "T": 10,
+          "Z": 20
+        },
+        "frontend": {
+          "Q": 20,
+          "p": 2
+        }
+      },
+      "mode": "drop-response",
+      "proxy_pid": 18465,
+      "startup_forwarded": true,
+      "target": {
+        "host": "127.0.0.1",
+        "port": 48065
+      }
+    },
+    "independent_pg": "HEAD|BACKTEST|1|16|0|NONE|t\nCAP|1000|1|80|2\nORDER|A|round/000000/subject/A|BUY|IOC|15520000|16000000|17000000|0.123|100|13|FILLED\nORDER|B|round/000000/subject/B|SELL|GTC|15520000|16000000|16000000|1|100|1|OPEN\nOBS|A|16000000|FILLED|0.123|0|17000000|round/000000/subject/A\nFILL|A|A/16000000|0.123|100|12.3|BASE|0.007|17000000\nDELIVERY|A|1|FILL|t|f\nSHARE|A|0|0|-\nSHARE|B|1|80|1000000\nIDENTITY|2|2|2\nCONTENT|2\n"
+  }
+]

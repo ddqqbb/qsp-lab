@@ -1,0 +1,9 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+javac 25.0.5.1
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+2a32a9dcbc42d67a50ad3a0de5efd102c8d2be46720045f2cbd6689f160ab7c7  /workspace/qsp-onboarding/java/m2/org/postgresql/postgresql/42.7.8/postgresql-42.7.8.jar
+lab09|lab09|17.12 (Debian 17.12-0+deb13u1)|/tmp/lab09-pg.dnWfUQuX/data|48065|127.0.0.1|on|on|on|0.3
+cgroup_cpu_max=400000 100000
+cgroup_memory_max=17179869184
