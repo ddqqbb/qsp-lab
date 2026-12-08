@@ -1,0 +1,23 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode, sharing)
+OBSERVED EMA3 16 -> forming18/15 -> completed15; SMA5 forming16/14.8; seed38/3 projected once
+PASS EMA/SMA completed, forming and exact seed semantics
+NEGATIVE_CONTROL EMA N5 [1,1,1,1,1,6] correct=2.666666666666666666666666666666666; both shortcuts=2.666666666666666666666666666666667
+PASS decimal-r01 alpha and single final rounding reject two tempting shortcuts
+PASS gaps, old offsets, independent state identities and round reuse
+PASS three signals preserve strict comparisons and exact ratio
+PASS a test-only indicator uses the ordinary registry without core changes
+OBSERVED weighted L=40 U=60 T=60 => UNKNOWN; OR still evaluated every active leaf
+PASS two group levels, complete leaf evaluation and small signal registration
+PASS cooldown and bar interval have distinct exact boundaries
+OBSERVED bucket own+firstFill+pending=3; rolling (left,now] counts2+own=3; old pending remains4th
+PASS bucket and rolling count original logical identities, including own once
+OBSERVED p122 refs105/120: gap20 FALSE, nearby20/max2 TRUE; exact VWAP4/3 never display-rounded
+PASS price gap and nearby use exact references with different quantifiers
+OBSERVED initialCapital1000/B1200 => no proposal; B1000+all proofs => one BUY_SLOT proposal; fees UNKNOWN => none
+PASS BUY_SLOT uses frozen initial capital and produces only a proposal
+PASS same pure registry extension is usable without changing BUY_SLOT engine
+PASS BUY_SLOT joins six opportunities to the same economic and price basis
+PASS execution quote remains mandatory even with all opportunities absent
+RESULT PASS; 13 bounded business groups; pure Java only; no database, publication, order acceptance, private API or trading capability tested
