@@ -1,0 +1,26 @@
+LAB-10 startup observation (safe metadata only)
+repository=/workspace/qsp-lab
+origin_fetch=https://github.com/ddqqbb/qsp-lab.git
+origin_push=https://github.com/ddqqbb/qsp-lab.git
+initial_branch=work
+initial_HEAD=824a4a34bc4ed1a25c754f98bdc7a9079186f2f3
+initial_worktree=clean
+initial_index=empty
+remote_main=2e7235aae3e9d939c82edc9af9c5cf4676bcbd55
+remote_authorized_branch=exp/lab-10-secret-storage
+remote_authorized_HEAD=26cf31db16b94d45077071abd145c9fa79aa511c
+switched_local_branch=exp/lab-10-secret-storage
+local_start_HEAD=26cf31db16b94d45077071abd145c9fa79aa511c
+latest_rules_read_at=2e7235aae3e9d939c82edc9af9c5cf4676bcbd55
+rules=README,AGENTS,WORKFLOW,RUNS,EXPERIMENTS,EVIDENCE,DESIGN-SOURCE,ENVIRONMENT,ROADMAP
+formal_V4=f30ae560f110653802ce7927cdc7620a78d69955
+formal_V3=d6932fe28e0678db858b5ad14aea20b545ca5d7e
+formal_access=anonymous-public-HTTPS-only; targeted files in task-private non-repository directory
+task_runtime=/workspace/lab10-runtime (fresh mode0700)
+final_suite_runtime=fresh mktemp /workspace/lab10-run.XXXXXXXX mode0700; owned marker; new PGDATA/socket/port; successful disposal
+unknown_existing_workspace_files=preserved; not inspected for business secrets
+no_main_merge=true
+no_reset_clean_stash_rebase_forcepush=true
+no_formal_repository_write_or_PR=true
+write_scope=experiments/lab-10/,evidence/lab-10/
+technical_connector_write_isolation=not_claimed

@@ -1,0 +1,48 @@
+CRYPTO_SCOPE=Java25 cryptography and strict synthetic v1 format only
+java=25.0.5.1 vendor=Eclipse Adoptium
+provider=SunJCE version 25
+random=NativePRNG provider=SUN
+PASS public-AES256-GCM-known-answer-no-AAD
+PASS roundtrip-exact-UTF8-whitespace
+PASS same-input-equivalence
+PASS same-operation-different-content-rejected
+PASS independent-v1-writer-readable
+PASS independent-v1-reader-exact-bytes
+PASS material-close-clears-owned-arrays
+PASS wrong-master
+PASS keyId-relabel-cannot-replace-GCM-authentication
+PASS trusted-identity-mismatch-0
+PASS trusted-identity-mismatch-1
+PASS trusted-identity-mismatch-2
+PASS trusted-identity-mismatch-3
+PASS trusted-identity-mismatch-4
+PASS trusted-identity-mismatch-5
+PASS trusted-identity-mismatch-6
+PASS tamper-offset-0
+PASS tamper-offset-8
+PASS tamper-offset-10
+PASS tamper-offset-12
+PASS tamper-offset-140
+PASS tamper-offset-156
+PASS tamper-offset-226
+PASS raw-AAD-mutation-even-with-matching-expected-identity
+PASS every-truncation-rejected-count=227
+PASS trailing-record-byte
+PASS u32-length-overflow
+PASS noncanonical-header-UTF8
+PASS u64-revision-out-of-supported-range
+PASS authenticated-empty-key
+PASS authenticated-invalid-secret-UTF8
+PASS authenticated-trailing-plaintext
+PASS authenticated-u32-plaintext-overflow
+PASS record-exactly-65536
+PASS 65536-authenticates-exact-content
+PASS record-65537
+PASS encrypt-65537-rejected-before-cipher-call
+PASS 32-encryptions-observed-distinct-random-nonces-not-a-uniqueness-proof
+PASS MUTANT-self-reported-identity-would-accept-wrong-store-oracle-detects
+PASS observed-SunJCE-update-releases-zero-before-bad-tag
+PASS observed-SunJCE-final-rejects-bad-tag
+PASS no-failed-call-returned-material
+RESULT=PASS assertions=42 rejected=253 failed-call-material-releases=0 actual-encryption-invocations=40
+LIMITS=no-filesystem-or-PG-proof; one-provider; no-cross-version-compatibility; no-real-adapter-format-proof; no-production-per-key-budget-or-entropy-proof; SECRET_STORAGE_UNVERIFIED unchanged

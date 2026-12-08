@@ -1,0 +1,6 @@
+compile_native=0
+compile_java=0
+crypto=0
+files=0
+cross_store=0
+fence=0

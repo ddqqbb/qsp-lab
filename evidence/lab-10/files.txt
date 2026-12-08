@@ -1,0 +1,59 @@
+java=25.0.5.1+2-LTS vendor=Eclipse Adoptium
+os=Linux arch=amd64 version=6.18.64
+provider=sun.nio.fs.LinuxFileSystemProvider fs=overlay
+PASS JDK CREATE_NEW created0600
+PASS reject JDK CREATE_NEW existing
+PASS COUNTEREXAMPLE ATOMIC_MOVE overwrote existing target
+PASS JDK SecureDirectoryStream available
+PASS COUNTEREXAMPLE SecureDirectoryStream.move overwrote existing target
+PASS JDK directory force returned (not power-loss proof)
+PASS absence proof sync without unlink
+PASS reject absence proof refuses existing file
+PASS native no-replace publish fsync readback
+PASS native creation0600
+PASS reject native existing target
+PASS target unchanged after EEXIST plus recovery sync
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject noncanonical reference
+PASS reject absence proof refuses symlink object
+PASS reject symlink read
+PASS reject symlink delete
+PASS symlink referent untouched
+PASS reject hardlink alias read
+PASS reject hardlink alias delete
+PASS reject changed file permissions
+PASS reject directory as file
+PASS synthetic FIFO created
+PASS reject FIFO without blocking
+PASS reject oversize before allocation
+PASS bounded 65536 bytes accepted
+PASS delete and already-absent recovery sync exact parent
+PASS reject actual file replacement after descriptor open
+PASS swap injection hit; no caller record returned
+PASS reject pinned directory replaced
+PASS replacement caused no publication to either directory
+PASS reject group writable ancestor
+PASS reject symlink root component
+PASS two independent JVM publishers ready
+PASS native concurrent no-replace exactly one winner
+PASS publisher children exited
+PASS one complete winner record retained
+PASS lifetime FileLock holder observed
+PASS independent JVM blocked by held FileLock
+PASS blocked contender exited
+PASS actual holder SIGKILL and observed process exit
+PASS new JVM acquired only after original process exit
+PASS replacement exited
+PASS lock inode never unlinked or replaced
+PASS alias fixture original JVM holds lock
+PASS alias descriptor closed while FileLock remains isValid
+PASS COUNTEREXAMPLE alias close permits second JVM while first alive and isValid
+PASS alias contender exited
+PASS alias holder exited
+RESULT checks=55 status=PASS limits=process-not-powerloss;caller-mutex-and-business-fence-required;no-malicious-sameuid-guarantee

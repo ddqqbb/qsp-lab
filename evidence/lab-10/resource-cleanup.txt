@@ -1,0 +1,8 @@
+final_full_suite_owned_runtime=disposed after verified PG stop
+development_and_targeted_runtime=/workspace/lab10-runtime
+original_owned_PG_stop=pg.sh ownership/PID/PGDATA verified; pg_ctl fast exited0
+original_postmaster_pid_file=absent before disposal
+original_task_runtime_disposal=complete; includes only this task synthetic master/ciphertext/PG credentials/data, private builds and anonymous temporary design reads
+other_workspace_files=untouched
+probe_children=explicitly waited/closed by probes
+cleanup_is_test_fixture_disposal=not a secret-store orphan recovery policy

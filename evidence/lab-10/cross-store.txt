@@ -1,0 +1,29 @@
+PG version=17.12 (Debian 17.12-0+deb13u1) fsync=on synchronous_commit=on full_page_writes=on
+PASS master expected-keyId -> original file -> READY; interrupted receipt recovered; overwrite rejected
+PROTOCOL reserve caller=08006 Evidence[mode=DROP_AFTER_COMMIT_RESPONSE, commitRequestSeen=true, commitForwarded=true, commitCommandCompleteSeen=true, idleReadySeen=true, injected=true, failure=null]
+PASS reservation COMMIT response lost; independent original row found; no file/no STAGED; missing original input cannot resume
+PROTOCOL stage=before caller=08006 Evidence[mode=DROP_BEFORE_FORWARD, commitRequestSeen=true, commitForwarded=false, commitCommandCompleteSeen=false, idleReadySeen=false, injected=true, failure=null]
+READBACK stage=before expected=RESERVED actual=RESERVED oldBackendEnded=true
+PASS stage before recovery same-ref/same-file/no-reencrypt K1=CURRENT
+PROTOCOL stage=after caller=08006 Evidence[mode=DROP_AFTER_COMMIT_RESPONSE, commitRequestSeen=true, commitForwarded=true, commitCommandCompleteSeen=true, idleReadySeen=true, injected=true, failure=null]
+READBACK stage=after expected=APPLIED actual=APPLIED oldBackendEnded=true
+PASS stage after recovery same-ref/same-file/no-reencrypt K1=CURRENT
+PASS same-key same-content returns original; different-content/identity rejected; existing target untouched; orphan retained unregistered
+PROTOCOL delete caller=08006 Evidence[mode=DROP_AFTER_COMMIT_RESPONSE, commitRequestSeen=true, commitForwarded=true, commitCommandCompleteSeen=true, idleReadySeen=true, injected=true, failure=null]
+PASS actual unlink+directory sync; delete COMMIT response lost; independent original receipt recovered; old stage history retained; retry content NOT_PROVEN
+PASS actual startup guard: old references+missing master, lost EXPECTED candidate, wrong keyId, 31-byte master all rejected; no file/DB replacement
+PASS process_halt phase=1 hit=true exit=81 lockReacquired=true finalFile=false result=CLOSED_NO_INPUT parentReencrypt=0 preRenameTempRetained=true
+PASS process_halt phase=2 hit=true exit=82 lockReacquired=true finalFile=false result=CLOSED_NO_INPUT parentReencrypt=0 preRenameTempRetained=true
+PASS process_halt phase=3 hit=true exit=83 lockReacquired=true finalFile=true result=APPLIED parentReencrypt=0 preRenameTempRetained=false
+PASS process_halt phase=4 hit=true exit=84 lockReacquired=true finalFile=true result=APPLIED parentReencrypt=0 preRenameTempRetained=false
+FINAL operation=after knowledge=APPLIED receipt=STAGED
+FINAL operation=before knowledge=APPLIED receipt=STAGED
+FINAL operation=crash1 knowledge=CLOSED_NO_INPUT receipt=NONE
+FINAL operation=crash2 knowledge=CLOSED_NO_INPUT receipt=NONE
+FINAL operation=crash3 knowledge=APPLIED receipt=STAGED
+FINAL operation=crash4 knowledge=APPLIED receipt=STAGED
+FINAL operation=delete-before knowledge=APPLIED receipt=DELETED_PROVEN
+FINAL operation=init knowledge=APPLIED receipt=MASTER_READY
+FINAL operation=old knowledge=APPLIED receipt=STAGED
+FINAL operation=reserve-unknown knowledge=CLOSED_NO_INPUT receipt=NONE
+PASS cross-store seam complete; no power-loss/device claim; credential bytes absent from DB schema

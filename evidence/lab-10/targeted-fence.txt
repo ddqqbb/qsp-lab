@@ -1,0 +1,13 @@
+Targeted rerun after final original-delete-identity reconstruction guard
+UTC=2026-12-08T11:16:02.005095+00:00
+changed_source=src/lab10/FenceProbe.java
+full_suite_sha256=301331d32984c853de30018f95ddbbf4b6a21dcae45163a19ef4cb393a2fe74a
+final_sha256=93d432e48d883e9ae2a896e2e2f182cbdfd4b79d60214e0317eeaaae574f8646
+other_source_fingerprints=unchanged
+compile=javac -d private-build src/lab10/*.java
+compile_exit=0
+command=java -Xmx256m --enable-native-access=ALL-UNNAMED -Djava.library.path=task-private-native-build -cp private-build:postgresql-42.7.8.jar lab10.FenceProbe task-private-db.properties fresh-private-runtime lab10_fence3
+PG=original-task-owned PostgreSQL17.12; new schema lab10_fence3; new directory; no existing schema overwritten
+run_exit=0
+output=fence.txt (final-source output)
+full_suite_exit=recorded separately in exit.txt; no claim of second full-suite run
